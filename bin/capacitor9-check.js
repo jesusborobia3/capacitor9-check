@@ -1,22 +1,26 @@
 #!/usr/bin/env node
 'use strict'
 const path = require('path')
-const { scanProject } = require('../src/scan')
+const { scanProject, isIgnored, readIgnoreFile } = require('../src/scan')
 
-const HELP = `Usage: capacitor9-check [dir] [--target 9.0.0] [--format text|json|github|markdown] [--fail-on error|warning|none]
+const HELP = `Usage: capacitor9-check [dir] [--target 9.0.0] [--format text|json|github|markdown] [--fail-on error|warning|none] [--ignore <pkg[@range]>]...
 
 Scans the Capacitor plugins installed in <dir>/node_modules (run npm ci first) for the
 Android/iOS APIs and build settings that Capacitor 9 removed, and for peer ranges that
-exclude Capacitor 9. Static text search: it does not compile anything.`
+exclude Capacitor 9. Static text search: it does not compile anything.
+
+--ignore skips a plugin you already patched, by name or name@range (repeatable, or comma separated).
+The same list can live in "ignore" in <dir>/.capacitor9-check.json.`
 
 function parseArgs (argv) {
-  const o = { dir: '.', target: '9.0.0', format: 'text', failOn: 'none' }
+  const o = { dir: '.', target: '9.0.0', format: 'text', failOn: 'none', ignore: [] }
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i]
     if (a === '-h' || a === '--help') o.help = true
     else if (a === '--target') o.target = argv[++i]
     else if (a === '--format') o.format = argv[++i]
     else if (a === '--fail-on') o.failOn = argv[++i]
+    else if (a === '--ignore') { if (argv[i + 1] === undefined) throw new Error('--ignore needs a value'); o.ignore.push(...argv[++i].split(',').map(x => x.trim()).filter(Boolean)) }
     else if (a.startsWith('--')) throw new Error('Unknown option ' + a)
     else o.dir = a
   }
@@ -95,7 +99,9 @@ function main (argv) {
   let o
   try { o = parseArgs(argv) } catch (e) { process.stderr.write(e.message + '\n\n' + HELP + '\n'); return 2 }
   if (o.help) { process.stdout.write(HELP + '\n'); return 0 }
-  const results = scanProject(path.resolve(o.dir), { target: o.target })
+  const root = path.resolve(o.dir)
+  const ignoreList = o.ignore.concat(readIgnoreFile(root))
+  const results = scanProject(root, { target: o.target }).filter(r => !isIgnored(r, ignoreList))
   const out = o.format === 'json' ? JSON.stringify({ target: o.target, plugins: results }, null, 2) + '\n'
     : o.format === 'github' ? renderGithub(results, o)
       : o.format === 'markdown' ? renderMarkdown(results, o)

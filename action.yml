@@ -10,6 +10,9 @@ inputs:
   target:
     description: Capacitor version to check the peer ranges against
     default: 9.0.0
+  ignore:
+    description: Comma separated plugins to skip, by name or name@range (for example plugins you patched with patch-package)
+    default: ''
   fail-on:
     description: error, warning or none
     default: none
@@ -21,4 +24,5 @@ runs:
         C9C_PATH: ${{ inputs.path }}
         C9C_TARGET: ${{ inputs.target }}
         C9C_FAIL_ON: ${{ inputs.fail-on }}
-      run: node "$GITHUB_ACTION_PATH/bin/capacitor9-check.js" "$C9C_PATH" --target "$C9C_TARGET" --format github --fail-on "$C9C_FAIL_ON"
+        C9C_IGNORE: ${{ inputs.ignore }}
+      run: node "$GITHUB_ACTION_PATH/bin/capacitor9-check.js" "$C9C_PATH" --target "$C9C_TARGET" --format github --fail-on "$C9C_FAIL_ON" --ignore "$C9C_IGNORE"

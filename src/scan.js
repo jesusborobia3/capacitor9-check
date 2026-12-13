@@ -200,4 +200,27 @@ function scanProject (root, opts = {}) {
     .sort((a, b) => a.name.localeCompare(b.name))
 }
 
-module.exports = { dedupe, kindOf, stripComments, scanText, scanPackage, findPlugins, scanProject, peerVerdict }
+// An ignore entry is a package name, or name@range (the range is matched against the installed version).
+function parseIgnoreEntry (entry) {
+  const text = String(entry).trim()
+  const at = text.lastIndexOf('@')
+  if (at <= 0) return { name: text, range: null }
+  return { name: text.slice(0, at), range: text.slice(at + 1) }
+}
+
+function isIgnored (result, entries) {
+  return entries.some(entry => {
+    const { name, range } = parseIgnoreEntry(entry)
+    if (!name || result.name !== name) return false
+    if (!range) return true
+    try { return satisfies(result.version, range) } catch { return false }
+  })
+}
+
+function readIgnoreFile (root) {
+  let parsed
+  try { parsed = JSON.parse(fs.readFileSync(path.join(root, '.capacitor9-check.json'), 'utf8')) } catch { return [] }
+  return Array.isArray(parsed && parsed.ignore) ? parsed.ignore.filter(x => typeof x === 'string') : []
+}
+
+module.exports = { parseIgnoreEntry, isIgnored, readIgnoreFile, dedupe, kindOf, stripComments, scanText, scanPackage, findPlugins, scanProject, peerVerdict }

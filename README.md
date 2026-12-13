@@ -32,6 +32,18 @@ SPM    @capacitor-community/sqlite@8.1.1  (peer >=8.0.0 admits target; 1 errors,
 
 Each finding becomes an annotation on the file inside `node_modules`.
 
+### Skipping plugins you already patched
+
+Skip a plugin by name, or by `name@range` (the range is matched against the installed version):
+
+```yaml
+- uses: jesusborobia3/capacitor9-check@v0
+  with:
+    ignore: some-plugin,@acme/old@^8.0.0
+```
+
+On the command line use `--ignore some-plugin` (repeatable or comma separated). The same list can live in `.capacitor9-check.json` at the app root: `{ "ignore": ["some-plugin", "@acme/old@^8.0.0"] }`.
+
 ## What it checks
 
 All rules come from the official guides: [plugins 9.0](https://capacitorjs.com/docs/updating/plugins/9-0) and [apps 9.0](https://capacitorjs.com/docs/updating/9-0). The list is in [`src/rules.js`](src/rules.js).

@@ -10,7 +10,10 @@ const { parseArgs, exitCode } = require('../bin/capacitor9-check')
 const BIN = path.join(__dirname, '..', 'bin', 'capacitor9-check.js')
 
 test('parseArgs', () => {
-  assert.deepStrictEqual(parseArgs(['app', '--format', 'json', '--fail-on', 'error']), { dir: 'app', target: '9.0.0', format: 'json', failOn: 'error' })
+  assert.deepStrictEqual(parseArgs(['app', '--format', 'json', '--fail-on', 'error']), { dir: 'app', target: '9.0.0', format: 'json', failOn: 'error', ignore: [] })
+  assert.deepStrictEqual(parseArgs(['--ignore', 'a, b@^1', '--ignore', 'c']).ignore, ['a', 'b@^1', 'c'])
+  assert.deepStrictEqual(parseArgs(['--ignore', '']).ignore, [])
+  assert.throws(() => parseArgs(['--ignore']))
   assert.throws(() => parseArgs(['--format', 'xml']))
   assert.throws(() => parseArgs(['--nope']))
 })
@@ -55,4 +58,37 @@ test('empty project says so', () => {
   const root = fs.mkdtempSync(path.join(require('os').tmpdir(), 'c9c-empty-'))
   const out = execFileSync('node', [BIN, root], { encoding: 'utf8' })
   assert.match(out, /No Capacitor plugins found/)
+})
+
+test('--ignore drops a plugin by name or by name@range', () => {
+  const root = fixture()
+  const names = (...args) => JSON.parse(execFileSync('node', [BIN, root, '--format', 'json', ...args], { encoding: 'utf8' })).plugins.map(p => p.name).sort()
+  assert.deepStrictEqual(names(), ['@acme/old', 'nested-plugin', 'new-plugin', 'peer-only'])
+  assert.deepStrictEqual(names('--ignore', '@acme/old'), ['nested-plugin', 'new-plugin', 'peer-only'])
+  assert.deepStrictEqual(names('--ignore', '@acme/old@^8.0.0,peer-only'), ['nested-plugin', 'new-plugin'])
+  assert.deepStrictEqual(names('--ignore', '@acme/old@^9.0.0'), ['@acme/old', 'nested-plugin', 'new-plugin', 'peer-only'])
+  assert.deepStrictEqual(names('--ignore', ''), ['@acme/old', 'nested-plugin', 'new-plugin', 'peer-only'])
+})
+
+test('an ignored plugin no longer fails --fail-on', () => {
+  const root = fixture()
+  const run = (...args) => spawnSync('node', [BIN, root, '--fail-on', 'error', ...args], { encoding: 'utf8' }).status
+  assert.strictEqual(run(), 1)
+  assert.strictEqual(run('--ignore', '@acme/old,peer-only,nested-plugin'), 0)
+})
+
+test('the ignore list can live in .capacitor9-check.json at the app root', () => {
+  const root = fixture()
+  fs.writeFileSync(path.join(root, '.capacitor9-check.json'), JSON.stringify({ ignore: ['peer-only', '@acme/old@<9', 3] }))
+  const out = JSON.parse(execFileSync('node', [BIN, root, '--format', 'json'], { encoding: 'utf8' }))
+  assert.deepStrictEqual(out.plugins.map(p => p.name).sort(), ['nested-plugin', 'new-plugin'])
+  fs.writeFileSync(path.join(root, '.capacitor9-check.json'), '{not json')
+  assert.strictEqual(JSON.parse(execFileSync('node', [BIN, root, '--format', 'json'], { encoding: 'utf8' })).plugins.length, 4)
+})
+
+test('action.yml passes its ignore input to --ignore', () => {
+  const yml = fs.readFileSync(path.join(__dirname, '..', 'action.yml'), 'utf8')
+  assert.match(yml, /^  ignore:/m)
+  assert.match(yml, /C9C_IGNORE: \$\{\{ inputs\.ignore \}\}/)
+  assert.match(yml, /--ignore "\$C9C_IGNORE"/)
 })
