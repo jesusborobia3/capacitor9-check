@@ -155,6 +155,15 @@ test('scanProject on an npm layout', () => {
   assert.strictEqual(byName['nested-plugin'].path, 'node_modules/@acme/old/node_modules/nested-plugin')
 })
 
+test('scanProject reports nested plugin paths relative to a project that sits behind a symlink', () => {
+  const root = fixture()
+  const link = path.join(fs.mkdtempSync(path.join(os.tmpdir(), 'c9c-link-')), 'app')
+  fs.symlinkSync(root, link, 'dir')
+  const byName = Object.fromEntries(scanProject(link).map(r => [r.name, r]))
+  assert.strictEqual(byName['nested-plugin'].path, 'node_modules/@acme/old/node_modules/nested-plugin')
+  assert.strictEqual(byName['peer-only'].path, 'node_modules/peer-only')
+})
+
 test('scanPackage reports platforms', () => {
   const root = fixture()
   const r = scanPackage(path.join(root, 'node_modules/@acme/old'))

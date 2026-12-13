@@ -185,7 +185,7 @@ function findPlugins (root) {
       const key = pkg.name + '@' + pkg.version
       if (!out.has(key)) out.set(key, { dir: real, rel: path.relative(root, dir).split(path.sep).join('/') })
     }
-    visitModules(path.join(real, 'node_modules'))
+    visitModules(path.join(dir, 'node_modules'))
   }
   visitModules(path.join(root, 'node_modules'))
   return [...out.values()]
