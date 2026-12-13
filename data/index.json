@@ -1,30 +1,30 @@
 {
- "generated": "2026-12-12T19:42:16.369Z",
+ "generated": "2026-12-13T16:25:05.241Z",
  "target": "9.0.0",
  "source": "npm search (keywords capacitor-plugin and capacitor), sorted by weekly downloads; latest version of each package",
  "summary": {
   "plugins": 300,
-  "weekly": 53635744,
+  "weekly": 53551166,
   "byVerdict": {
    "ok": {
     "count": 145,
-    "weekly": 43307918
+    "weekly": 43234643
    },
    "warnings": {
     "count": 16,
-    "weekly": 1689612
+    "weekly": 1671660
    },
    "breaks-spm": {
     "count": 53,
-    "weekly": 5668792
+    "weekly": 5683662
    },
    "breaks": {
     "count": 83,
-    "weekly": 2938470
+    "weekly": 2930485
    },
    "peer-only": {
     "count": 3,
-    "weekly": 30952
+    "weekly": 30716
    }
   }
  },
@@ -64,7 +64,7 @@
    "findings": []
   },
   {
-   "weekly": 2880684,
+   "weekly": 2888158,
    "name": "@capacitor/status-bar",
    "version": "9.0.2",
    "next": "9.0.0-alpha.2",
@@ -79,7 +79,7 @@
    "findings": []
   },
   {
-   "weekly": 2833073,
+   "weekly": 2844298,
    "name": "@capacitor/browser",
    "version": "9.0.2",
    "next": "9.0.0-alpha.2",
@@ -94,7 +94,7 @@
    "findings": []
   },
   {
-   "weekly": 2806697,
+   "weekly": 2809888,
    "name": "@capacitor/splash-screen",
    "version": "9.0.2",
    "next": "9.0.0-alpha.2",
@@ -124,7 +124,7 @@
    "findings": []
   },
   {
-   "weekly": 2662084,
+   "weekly": 2659129,
    "name": "@capacitor/filesystem",
    "version": "9.0.0",
    "next": "8.2.0-next.9",
@@ -154,7 +154,7 @@
    "findings": []
   },
   {
-   "weekly": 2503363,
+   "weekly": 2518173,
    "name": "@capacitor/haptics",
    "version": "9.0.0",
    "next": "9.0.0-next.3",
@@ -169,7 +169,7 @@
    "findings": []
   },
   {
-   "weekly": 1799620,
+   "weekly": 1802499,
    "name": "@capacitor/preferences",
    "version": "9.0.2",
    "next": "9.0.0-alpha.2",
@@ -184,7 +184,7 @@
    "findings": []
   },
   {
-   "weekly": 1589493,
+   "weekly": 1584871,
    "name": "@capacitor/camera",
    "version": "9.0.1",
    "next": "8.2.6-next.3",
@@ -229,7 +229,7 @@
    "findings": []
   },
   {
-   "weekly": 1070526,
+   "weekly": 1067439,
    "name": "@capacitor/geolocation",
    "version": "9.0.0",
    "next": "9.0.0-next.5",
@@ -259,7 +259,7 @@
    "findings": []
   },
   {
-   "weekly": 714071,
+   "weekly": 701523,
    "name": "@capgo/capacitor-updater",
    "version": "9.1.1",
    "next": null,
@@ -284,7 +284,7 @@
    ]
   },
   {
-   "weekly": 637507,
+   "weekly": 643541,
    "name": "@aparajita/capacitor-secure-storage",
    "version": "8.0.1",
    "next": null,
@@ -336,7 +336,7 @@
    ]
   },
   {
-   "weekly": 549560,
+   "weekly": 545611,
    "name": "@capacitor-firebase/messaging",
    "version": "8.7.0",
    "next": null,
@@ -388,7 +388,7 @@
    ]
   },
   {
-   "weekly": 489517,
+   "weekly": 485821,
    "name": "@capacitor/clipboard",
    "version": "9.0.2",
    "next": "9.0.0-alpha.2",
@@ -403,7 +403,7 @@
    "findings": []
   },
   {
-   "weekly": 460880,
+   "weekly": 454652,
    "name": "@capacitor/app-launcher",
    "version": "9.0.2",
    "next": "9.0.0-alpha.2",
@@ -418,7 +418,22 @@
    "findings": []
   },
   {
-   "weekly": 446931,
+   "weekly": 435946,
+   "name": "@capgo/capacitor-native-biometric",
+   "version": "9.0.0",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 435547,
    "name": "@aparajita/capacitor-biometric-auth",
    "version": "10.0.0",
    "next": null,
@@ -468,21 +483,6 @@
      "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
     }
    ]
-  },
-  {
-   "weekly": 438597,
-   "name": "@capgo/capacitor-native-biometric",
-   "version": "9.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
   },
   {
    "weekly": 432536,
@@ -552,7 +552,7 @@
    ]
   },
   {
-   "weekly": 375665,
+   "weekly": 379951,
    "name": "capacitor-native-settings",
    "version": "8.2.0",
    "next": null,
@@ -656,7 +656,7 @@
    ]
   },
   {
-   "weekly": 343726,
+   "weekly": 343290,
    "name": "@capacitor-community/keep-awake",
    "version": "8.0.1",
    "next": null,
@@ -708,7 +708,7 @@
    ]
   },
   {
-   "weekly": 328145,
+   "weekly": 329455,
    "name": "@capacitor-community/in-app-review",
    "version": "8.0.0",
    "next": null,
@@ -812,7 +812,22 @@
    ]
   },
   {
-   "weekly": 301629,
+   "weekly": 299238,
+   "name": "@capacitor/screen-orientation",
+   "version": "9.0.2",
+   "next": "9.0.0-alpha.2",
+   "published": null,
+   "peerRange": ">=9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 297312,
    "name": "capacitor-secure-storage-plugin",
    "version": "0.15.0",
    "next": "0.2.1-0",
@@ -835,21 +850,6 @@
      "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
     }
    ]
-  },
-  {
-   "weekly": 299238,
-   "name": "@capacitor/screen-orientation",
-   "version": "9.0.2",
-   "next": "9.0.0-alpha.2",
-   "published": null,
-   "peerRange": ">=9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
   },
   {
    "weekly": 296266,
@@ -904,7 +904,7 @@
    ]
   },
   {
-   "weekly": 272966,
+   "weekly": 272018,
    "name": "@capacitor-mlkit/barcode-scanning",
    "version": "8.2.2",
    "next": "7.0.0-next.4",
@@ -990,6 +990,21 @@
    ]
   },
   {
+   "weekly": 248181,
+   "name": "@capacitor/barcode-scanner",
+   "version": "4.0.1",
+   "next": null,
+   "published": null,
+   "peerRange": ">=9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
    "weekly": 235415,
    "name": "@capacitor-community/apple-sign-in",
    "version": "7.1.0",
@@ -1051,22 +1066,7 @@
    ]
   },
   {
-   "weekly": 233245,
-   "name": "@capacitor/barcode-scanner",
-   "version": "4.0.1",
-   "next": null,
-   "published": null,
-   "peerRange": ">=9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 225514,
+   "weekly": 226342,
    "name": "@capacitor-firebase/authentication",
    "version": "8.7.0",
    "next": null,
@@ -1118,7 +1118,7 @@
    ]
   },
   {
-   "weekly": 224440,
+   "weekly": 225991,
    "name": "@capawesome/capacitor-file-picker",
    "version": "8.1.1",
    "next": null,
@@ -1292,10 +1292,62 @@
    ]
   },
   {
-   "weekly": 187417,
+   "weekly": 184062,
    "name": "@capacitor-community/file-opener",
    "version": "8.0.1",
    "next": null,
+   "published": null,
+   "peerRange": ">=8.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "breaks-spm",
+   "errors": 1,
+   "warnings": 3,
+   "findings": [
+    {
+     "rule": "spm-capacitor-swift-pm",
+     "severity": "error",
+     "file": "Package.swift",
+     "line": 13,
+     "count": 3,
+     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
+     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
+    },
+    {
+     "rule": "spm-cordova-product",
+     "severity": "warning",
+     "file": "Package.swift",
+     "line": 20,
+     "count": 1,
+     "message": "Unconditional Cordova product in Package.swift",
+     "fix": "Remove it"
+    },
+    {
+     "rule": "gradle-project-has-property",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 2,
+     "count": 7,
+     "message": "hasProperty() on project; Gradle 10 will make this an error",
+     "fix": "rootProject.hasProperty(...)"
+    },
+    {
+     "rule": "r8-no-consumer-rules",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 1,
+     "count": 1,
+     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
+     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
+    }
+   ]
+  },
+  {
+   "weekly": 178545,
+   "name": "@capacitor-community/speech-recognition",
+   "version": "8.0.0",
+   "next": "5.0.0-0",
    "published": null,
    "peerRange": ">=8.0.0",
    "peer": "admits",
@@ -1374,84 +1426,7 @@
    "findings": []
   },
   {
-   "weekly": 173707,
-   "name": "@capawesome/capacitor-android-edge-to-edge-support",
-   "version": "8.0.8",
-   "next": null,
-   "published": null,
-   "peerRange": ">=8.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": false,
-   "verdict": "warnings",
-   "errors": 0,
-   "warnings": 1,
-   "findings": [
-    {
-     "rule": "gradle-project-has-property",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 2,
-     "count": 7,
-     "message": "hasProperty() on project; Gradle 10 will make this an error",
-     "fix": "rootProject.hasProperty(...)"
-    }
-   ]
-  },
-  {
-   "weekly": 172634,
-   "name": "@capacitor-community/speech-recognition",
-   "version": "8.0.0",
-   "next": "5.0.0-0",
-   "published": null,
-   "peerRange": ">=8.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "breaks-spm",
-   "errors": 1,
-   "warnings": 3,
-   "findings": [
-    {
-     "rule": "spm-capacitor-swift-pm",
-     "severity": "error",
-     "file": "Package.swift",
-     "line": 13,
-     "count": 3,
-     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
-     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
-    },
-    {
-     "rule": "spm-cordova-product",
-     "severity": "warning",
-     "file": "Package.swift",
-     "line": 20,
-     "count": 1,
-     "message": "Unconditional Cordova product in Package.swift",
-     "fix": "Remove it"
-    },
-    {
-     "rule": "gradle-project-has-property",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 2,
-     "count": 7,
-     "message": "hasProperty() on project; Gradle 10 will make this an error",
-     "fix": "rootProject.hasProperty(...)"
-    },
-    {
-     "rule": "r8-no-consumer-rules",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 1,
-     "count": 1,
-     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
-     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
-    }
-   ]
-  },
-  {
-   "weekly": 170533,
+   "weekly": 174993,
    "name": "@capacitor-community/text-to-speech",
    "version": "8.0.2",
    "next": null,
@@ -1503,6 +1478,31 @@
    ]
   },
   {
+   "weekly": 173290,
+   "name": "@capawesome/capacitor-android-edge-to-edge-support",
+   "version": "8.0.8",
+   "next": null,
+   "published": null,
+   "peerRange": ">=8.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": false,
+   "verdict": "warnings",
+   "errors": 0,
+   "warnings": 1,
+   "findings": [
+    {
+     "rule": "gradle-project-has-property",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 2,
+     "count": 7,
+     "message": "hasProperty() on project; Gradle 10 will make this an error",
+     "fix": "rootProject.hasProperty(...)"
+    }
+   ]
+  },
+  {
    "weekly": 167307,
    "name": "@capacitor-community/admob",
    "version": "9.0.0",
@@ -1518,7 +1518,7 @@
    "findings": []
   },
   {
-   "weekly": 155337,
+   "weekly": 155421,
    "name": "@capacitor/file-transfer",
    "version": "3.0.0",
    "next": null,
@@ -1585,7 +1585,7 @@
    ]
   },
   {
-   "weekly": 145998,
+   "weekly": 147005,
    "name": "@capacitor/text-zoom",
    "version": "9.0.2",
    "next": "9.0.0-alpha.2",
@@ -1600,7 +1600,7 @@
    "findings": []
   },
   {
-   "weekly": 140745,
+   "weekly": 141554,
    "name": "@capgo/capacitor-speech-recognition",
    "version": "9.0.1",
    "next": null,
@@ -1615,7 +1615,7 @@
    "findings": []
   },
   {
-   "weekly": 135498,
+   "weekly": 133010,
    "name": "@capacitor-community/media",
    "version": "9.1.0",
    "next": null,
@@ -1674,6 +1674,21 @@
      "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
     }
    ]
+  },
+  {
+   "weekly": 124185,
+   "name": "capacitor-blob-writer",
+   "version": "2.0.1",
+   "next": null,
+   "published": null,
+   "peerRange": ">=9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
   },
   {
    "weekly": 124045,
@@ -1737,10 +1752,10 @@
    ]
   },
   {
-   "weekly": 120875,
-   "name": "capacitor-blob-writer",
-   "version": "2.0.1",
-   "next": null,
+   "weekly": 121587,
+   "name": "@capacitor/file-viewer",
+   "version": "3.0.0",
+   "next": "3.0.0-beta.0",
    "published": null,
    "peerRange": ">=9.0.0",
    "peer": "admits",
@@ -1752,7 +1767,59 @@
    "findings": []
   },
   {
-   "weekly": 118220,
+   "weekly": 120754,
+   "name": "capacitor-plugin-safe-area",
+   "version": "5.0.1",
+   "next": null,
+   "published": null,
+   "peerRange": ">=8.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "breaks-spm",
+   "errors": 1,
+   "warnings": 3,
+   "findings": [
+    {
+     "rule": "spm-capacitor-swift-pm",
+     "severity": "error",
+     "file": "Package.swift",
+     "line": 13,
+     "count": 3,
+     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
+     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
+    },
+    {
+     "rule": "spm-cordova-product",
+     "severity": "warning",
+     "file": "Package.swift",
+     "line": 20,
+     "count": 1,
+     "message": "Unconditional Cordova product in Package.swift",
+     "fix": "Remove it"
+    },
+    {
+     "rule": "gradle-project-has-property",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 2,
+     "count": 7,
+     "message": "hasProperty() on project; Gradle 10 will make this an error",
+     "fix": "rootProject.hasProperty(...)"
+    },
+    {
+     "rule": "r8-no-consumer-rules",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 1,
+     "count": 1,
+     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
+     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
+    }
+   ]
+  },
+  {
+   "weekly": 112019,
    "name": "@capacitor-community/safe-area",
    "version": "8.0.1",
    "next": null,
@@ -1829,73 +1896,6 @@
      "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
     }
    ]
-  },
-  {
-   "weekly": 117528,
-   "name": "capacitor-plugin-safe-area",
-   "version": "5.0.1",
-   "next": null,
-   "published": null,
-   "peerRange": ">=8.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "breaks-spm",
-   "errors": 1,
-   "warnings": 3,
-   "findings": [
-    {
-     "rule": "spm-capacitor-swift-pm",
-     "severity": "error",
-     "file": "Package.swift",
-     "line": 13,
-     "count": 3,
-     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
-     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
-    },
-    {
-     "rule": "spm-cordova-product",
-     "severity": "warning",
-     "file": "Package.swift",
-     "line": 20,
-     "count": 1,
-     "message": "Unconditional Cordova product in Package.swift",
-     "fix": "Remove it"
-    },
-    {
-     "rule": "gradle-project-has-property",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 2,
-     "count": 7,
-     "message": "hasProperty() on project; Gradle 10 will make this an error",
-     "fix": "rootProject.hasProperty(...)"
-    },
-    {
-     "rule": "r8-no-consumer-rules",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 1,
-     "count": 1,
-     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
-     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
-    }
-   ]
-  },
-  {
-   "weekly": 116519,
-   "name": "@capacitor/file-viewer",
-   "version": "3.0.0",
-   "next": "3.0.0-beta.0",
-   "published": null,
-   "peerRange": ">=9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
   },
   {
    "weekly": 106881,
@@ -1980,7 +1980,7 @@
    "findings": []
   },
   {
-   "weekly": 90771,
+   "weekly": 88276,
    "name": "@capacitor/action-sheet",
    "version": "9.0.2",
    "next": "9.0.0-alpha.2",
@@ -2010,7 +2010,7 @@
    "findings": []
   },
   {
-   "weekly": 76919,
+   "weekly": 77824,
    "name": "capacitor-voice-recorder",
    "version": "7.0.6",
    "next": null,
@@ -2053,7 +2053,7 @@
    ]
   },
   {
-   "weekly": 75162,
+   "weekly": 76435,
    "name": "@capgo/capacitor-passkey",
    "version": "9.0.1",
    "next": null,
@@ -2068,22 +2068,7 @@
    "findings": []
   },
   {
-   "weekly": 73193,
-   "name": "@capgo/capacitor-inappbrowser",
-   "version": "9.1.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 71546,
+   "weekly": 73662,
    "name": "@capgo/capacitor-health",
    "version": "9.0.0",
    "next": null,
@@ -2098,7 +2083,22 @@
    "findings": []
   },
   {
-   "weekly": 71003,
+   "weekly": 71214,
+   "name": "@capgo/capacitor-inappbrowser",
+   "version": "9.1.0",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 70143,
    "name": "@capawesome/capacitor-app-review",
    "version": "8.1.0",
    "next": null,
@@ -2150,7 +2150,7 @@
    ]
   },
   {
-   "weekly": 67825,
+   "weekly": 68875,
    "name": "@capgo/capacitor-share-target",
    "version": "9.0.0",
    "next": null,
@@ -2190,7 +2190,7 @@
    "findings": []
   },
   {
-   "weekly": 65421,
+   "weekly": 66970,
    "name": "@capacitor/privacy-screen",
    "version": "3.0.0",
    "next": "2.0.2-next.1",
@@ -2220,7 +2220,7 @@
    "findings": []
   },
   {
-   "weekly": 64927,
+   "weekly": 64840,
    "name": "capacitor-plugin-app-tracking-transparency",
    "version": "3.0.0",
    "next": "2.0.5-0",
@@ -2254,21 +2254,6 @@
    ]
   },
   {
-   "weekly": 63274,
-   "name": "@capgo/camera-preview",
-   "version": "9.0.0",
-   "next": "7.8.1-alpha.0",
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
    "weekly": 61841,
    "name": "@capgo/background-geolocation",
    "version": "9.0.1",
@@ -2284,10 +2269,10 @@
    "findings": []
   },
   {
-   "weekly": 61374,
-   "name": "@capgo/capacitor-printer",
-   "version": "9.0.1",
-   "next": null,
+   "weekly": 60748,
+   "name": "@capgo/camera-preview",
+   "version": "9.0.0",
+   "next": "7.8.1-alpha.0",
    "published": null,
    "peerRange": "^9.0.0",
    "peer": "admits",
@@ -2347,6 +2332,100 @@
      "count": 2,
      "message": "getConfigValue(...) was removed (Android and iOS)",
      "fix": "getConfig() and the typed PluginConfig accessors"
+    },
+    {
+     "rule": "r8-no-consumer-rules",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 1,
+     "count": 1,
+     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
+     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
+    }
+   ]
+  },
+  {
+   "weekly": 59503,
+   "name": "@capgo/capacitor-printer",
+   "version": "9.0.1",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 59407,
+   "name": "appsflyer-capacitor-plugin",
+   "version": "7.0.4",
+   "next": null,
+   "published": null,
+   "peerRange": ">=8.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "breaks",
+   "errors": 3,
+   "warnings": 4,
+   "findings": [
+    {
+     "rule": "spm-capacitor-swift-pm",
+     "severity": "error",
+     "file": "Package.swift",
+     "line": 13,
+     "count": 3,
+     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
+     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
+    },
+    {
+     "rule": "spm-cordova-product",
+     "severity": "warning",
+     "file": "Package.swift",
+     "line": 26,
+     "count": 1,
+     "message": "Unconditional Cordova product in Package.swift",
+     "fix": "Remove it"
+    },
+    {
+     "rule": "gradle-proguard-android-txt",
+     "severity": "error",
+     "file": "android/build.gradle",
+     "line": 173,
+     "count": 1,
+     "message": "AGP 9 removed proguard-android.txt",
+     "fix": "getDefaultProguardFile('proguard-android-optimize.txt')"
+    },
+    {
+     "rule": "gradle-kotlin-android-plugin",
+     "severity": "error",
+     "file": "android/build.gradle",
+     "line": 150,
+     "count": 2,
+     "message": "Standalone Kotlin plugin applied; AGP 9 bundles Kotlin and the guide says to remove it",
+     "fix": "Remove kotlin-android, kotlin_version, kotlin-stdlib and kotlin-gradle-plugin"
+    },
+    {
+     "rule": "gradle-core-ktx",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 210,
+     "count": 1,
+     "message": "core-ktx is now a compatibility stub",
+     "fix": "androidx.core:core"
+    },
+    {
+     "rule": "gradle-project-has-property",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 132,
+     "count": 8,
+     "message": "hasProperty() on project; Gradle 10 will make this an error",
+     "fix": "rootProject.hasProperty(...)"
     },
     {
      "rule": "r8-no-consumer-rules",
@@ -2455,91 +2534,12 @@
    ]
   },
   {
-   "weekly": 58684,
-   "name": "appsflyer-capacitor-plugin",
-   "version": "7.0.4",
-   "next": null,
+   "weekly": 58682,
+   "name": "@capacitor-community/stripe-terminal",
+   "version": "9.0.1",
+   "next": "9.0.0-0",
    "published": null,
-   "peerRange": ">=8.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "breaks",
-   "errors": 3,
-   "warnings": 4,
-   "findings": [
-    {
-     "rule": "spm-capacitor-swift-pm",
-     "severity": "error",
-     "file": "Package.swift",
-     "line": 13,
-     "count": 3,
-     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
-     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
-    },
-    {
-     "rule": "spm-cordova-product",
-     "severity": "warning",
-     "file": "Package.swift",
-     "line": 26,
-     "count": 1,
-     "message": "Unconditional Cordova product in Package.swift",
-     "fix": "Remove it"
-    },
-    {
-     "rule": "gradle-proguard-android-txt",
-     "severity": "error",
-     "file": "android/build.gradle",
-     "line": 173,
-     "count": 1,
-     "message": "AGP 9 removed proguard-android.txt",
-     "fix": "getDefaultProguardFile('proguard-android-optimize.txt')"
-    },
-    {
-     "rule": "gradle-kotlin-android-plugin",
-     "severity": "error",
-     "file": "android/build.gradle",
-     "line": 150,
-     "count": 2,
-     "message": "Standalone Kotlin plugin applied; AGP 9 bundles Kotlin and the guide says to remove it",
-     "fix": "Remove kotlin-android, kotlin_version, kotlin-stdlib and kotlin-gradle-plugin"
-    },
-    {
-     "rule": "gradle-core-ktx",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 210,
-     "count": 1,
-     "message": "core-ktx is now a compatibility stub",
-     "fix": "androidx.core:core"
-    },
-    {
-     "rule": "gradle-project-has-property",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 132,
-     "count": 8,
-     "message": "hasProperty() on project; Gradle 10 will make this an error",
-     "fix": "rootProject.hasProperty(...)"
-    },
-    {
-     "rule": "r8-no-consumer-rules",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 1,
-     "count": 1,
-     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
-     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
-    }
-   ]
-  },
-  {
-   "weekly": 56677,
-   "name": "@capgo/capacitor-nfc",
-   "version": "9.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
+   "peerRange": ">=9.0.0",
    "peer": "admits",
    "android": true,
    "ios": true,
@@ -2564,21 +2564,6 @@
    "findings": []
   },
   {
-   "weekly": 56064,
-   "name": "@capacitor-community/stripe-terminal",
-   "version": "9.0.1",
-   "next": "9.0.0-0",
-   "published": null,
-   "peerRange": ">=9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
    "weekly": 54359,
    "name": "@capacitor/screen-reader",
    "version": "9.0.2",
@@ -2594,8 +2579,8 @@
    "findings": []
   },
   {
-   "weekly": 52051,
-   "name": "@capgo/capacitor-media-session",
+   "weekly": 53278,
+   "name": "@capgo/capacitor-nfc",
    "version": "9.0.0",
    "next": null,
    "published": null,
@@ -2607,6 +2592,58 @@
    "errors": 0,
    "warnings": 0,
    "findings": []
+  },
+  {
+   "weekly": 52948,
+   "name": "@capawesome-team/capacitor-file-opener",
+   "version": "8.1.1",
+   "next": null,
+   "published": null,
+   "peerRange": ">=8.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "breaks-spm",
+   "errors": 1,
+   "warnings": 3,
+   "findings": [
+    {
+     "rule": "spm-capacitor-swift-pm",
+     "severity": "error",
+     "file": "Package.swift",
+     "line": 13,
+     "count": 3,
+     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
+     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
+    },
+    {
+     "rule": "spm-cordova-product",
+     "severity": "warning",
+     "file": "Package.swift",
+     "line": 20,
+     "count": 1,
+     "message": "Unconditional Cordova product in Package.swift",
+     "fix": "Remove it"
+    },
+    {
+     "rule": "gradle-project-has-property",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 2,
+     "count": 8,
+     "message": "hasProperty() on project; Gradle 10 will make this an error",
+     "fix": "rootProject.hasProperty(...)"
+    },
+    {
+     "rule": "r8-no-consumer-rules",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 1,
+     "count": 1,
+     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
+     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
+    }
+   ]
   },
   {
    "weekly": 51193,
@@ -2676,59 +2713,22 @@
    ]
   },
   {
-   "weekly": 47594,
-   "name": "@capawesome-team/capacitor-file-opener",
-   "version": "8.1.1",
+   "weekly": 49468,
+   "name": "@capgo/capacitor-media-session",
+   "version": "9.0.0",
    "next": null,
    "published": null,
-   "peerRange": ">=8.0.0",
+   "peerRange": "^9.0.0",
    "peer": "admits",
    "android": true,
    "ios": true,
-   "verdict": "breaks-spm",
-   "errors": 1,
-   "warnings": 3,
-   "findings": [
-    {
-     "rule": "spm-capacitor-swift-pm",
-     "severity": "error",
-     "file": "Package.swift",
-     "line": 13,
-     "count": 3,
-     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
-     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
-    },
-    {
-     "rule": "spm-cordova-product",
-     "severity": "warning",
-     "file": "Package.swift",
-     "line": 20,
-     "count": 1,
-     "message": "Unconditional Cordova product in Package.swift",
-     "fix": "Remove it"
-    },
-    {
-     "rule": "gradle-project-has-property",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 2,
-     "count": 8,
-     "message": "hasProperty() on project; Gradle 10 will make this an error",
-     "fix": "rootProject.hasProperty(...)"
-    },
-    {
-     "rule": "r8-no-consumer-rules",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 1,
-     "count": 1,
-     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
-     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
-    }
-   ]
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
   },
   {
-   "weekly": 46631,
+   "weekly": 48509,
    "name": "@capawesome/capacitor-app-shortcuts",
    "version": "8.0.3",
    "next": null,
@@ -2957,7 +2957,7 @@
    ]
   },
   {
-   "weekly": 43866,
+   "weekly": 44222,
    "name": "@transistorsoft/capacitor-background-fetch",
    "version": "8.2.0",
    "next": null,
@@ -3000,7 +3000,7 @@
    ]
   },
   {
-   "weekly": 43630,
+   "weekly": 40879,
    "name": "@capgo/capacitor-autofill-save-password",
    "version": "9.0.1",
    "next": null,
@@ -3015,74 +3015,7 @@
    "findings": []
   },
   {
-   "weekly": 41071,
-   "name": "@capgo/capacitor-in-app-review",
-   "version": "9.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 40929,
-   "name": "@capawesome/capacitor-apple-sign-in",
-   "version": "0.1.5",
-   "next": null,
-   "published": null,
-   "peerRange": ">=8.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "breaks-spm",
-   "errors": 1,
-   "warnings": 3,
-   "findings": [
-    {
-     "rule": "spm-capacitor-swift-pm",
-     "severity": "error",
-     "file": "Package.swift",
-     "line": 13,
-     "count": 3,
-     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
-     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
-    },
-    {
-     "rule": "spm-cordova-product",
-     "severity": "warning",
-     "file": "Package.swift",
-     "line": 20,
-     "count": 1,
-     "message": "Unconditional Cordova product in Package.swift",
-     "fix": "Remove it"
-    },
-    {
-     "rule": "gradle-project-has-property",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 2,
-     "count": 7,
-     "message": "hasProperty() on project; Gradle 10 will make this an error",
-     "fix": "rootProject.hasProperty(...)"
-    },
-    {
-     "rule": "r8-no-consumer-rules",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 1,
-     "count": 1,
-     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
-     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
-    }
-   ]
-  },
-  {
-   "weekly": 39737,
+   "weekly": 40728,
    "name": "@capacitor-community/privacy-screen",
    "version": "8.0.0",
    "next": null,
@@ -3143,6 +3076,67 @@
    ]
   },
   {
+   "weekly": 40040,
+   "name": "@capacitor-community/generic-oauth2",
+   "version": "7.1.0",
+   "next": null,
+   "published": null,
+   "peerRange": ">=7.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "breaks",
+   "errors": 2,
+   "warnings": 3,
+   "findings": [
+    {
+     "rule": "spm-capacitor-swift-pm",
+     "severity": "error",
+     "file": "Package.swift",
+     "line": 13,
+     "count": 3,
+     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
+     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
+    },
+    {
+     "rule": "spm-cordova-product",
+     "severity": "warning",
+     "file": "Package.swift",
+     "line": 21,
+     "count": 1,
+     "message": "Unconditional Cordova product in Package.swift",
+     "fix": "Remove it"
+    },
+    {
+     "rule": "gradle-proguard-android-txt",
+     "severity": "error",
+     "file": "android/build.gradle",
+     "line": 40,
+     "count": 1,
+     "message": "AGP 9 removed proguard-android.txt",
+     "fix": "getDefaultProguardFile('proguard-android-optimize.txt')"
+    },
+    {
+     "rule": "gradle-project-has-property",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 2,
+     "count": 11,
+     "message": "hasProperty() on project; Gradle 10 will make this an error",
+     "fix": "rootProject.hasProperty(...)"
+    },
+    {
+     "rule": "r8-no-consumer-rules",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 1,
+     "count": 1,
+     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
+     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
+    }
+   ]
+  },
+  {
    "weekly": 39484,
    "name": "@capgo/capacitor-contacts",
    "version": "9.0.0",
@@ -3158,9 +3152,76 @@
    "findings": []
   },
   {
+   "weekly": 39422,
+   "name": "@capawesome/capacitor-apple-sign-in",
+   "version": "0.1.5",
+   "next": null,
+   "published": null,
+   "peerRange": ">=8.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "breaks-spm",
+   "errors": 1,
+   "warnings": 3,
+   "findings": [
+    {
+     "rule": "spm-capacitor-swift-pm",
+     "severity": "error",
+     "file": "Package.swift",
+     "line": 13,
+     "count": 3,
+     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
+     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
+    },
+    {
+     "rule": "spm-cordova-product",
+     "severity": "warning",
+     "file": "Package.swift",
+     "line": 20,
+     "count": 1,
+     "message": "Unconditional Cordova product in Package.swift",
+     "fix": "Remove it"
+    },
+    {
+     "rule": "gradle-project-has-property",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 2,
+     "count": 7,
+     "message": "hasProperty() on project; Gradle 10 will make this an error",
+     "fix": "rootProject.hasProperty(...)"
+    },
+    {
+     "rule": "r8-no-consumer-rules",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 1,
+     "count": 1,
+     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
+     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
+    }
+   ]
+  },
+  {
    "weekly": 38664,
    "name": "@capgo/capacitor-install-referrer",
    "version": "9.0.1",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 38406,
+   "name": "@capgo/capacitor-in-app-review",
+   "version": "9.0.0",
    "next": null,
    "published": null,
    "peerRange": "^9.0.0",
@@ -3243,21 +3304,6 @@
    ]
   },
   {
-   "weekly": 37643,
-   "name": "@capgo/capacitor-launch-navigator",
-   "version": "9.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
    "weekly": 37024,
    "name": "@capacitor-community/camera-preview",
    "version": "8.0.2",
@@ -3334,21 +3380,6 @@
    "findings": []
   },
   {
-   "weekly": 36536,
-   "name": "@capgo/capacitor-is-root",
-   "version": "9.0.1",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
    "weekly": 36371,
    "name": "@capgo/capacitor-shake",
    "version": "9.0.0",
@@ -3364,79 +3395,9 @@
    "findings": []
   },
   {
-   "weekly": 36344,
-   "name": "@capgo/capacitor-file-compressor",
-   "version": "9.0.1",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "warnings",
-   "errors": 0,
-   "warnings": 1,
-   "findings": [
-    {
-     "rule": "r8-no-consumer-rules",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 1,
-     "count": 1,
-     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
-     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
-    }
-   ]
-  },
-  {
-   "weekly": 36121,
-   "name": "@capgo/capacitor-flash",
-   "version": "9.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 35971,
+   "weekly": 35990,
    "name": "@capgo/capacitor-device-info",
    "version": "9.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 35868,
-   "name": "@capgo/capacitor-persistent-account",
-   "version": "9.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 35860,
-   "name": "@capgo/capacitor-crisp",
-   "version": "9.0.1",
    "next": null,
    "published": null,
    "peerRange": "^9.0.0",
@@ -3455,142 +3416,6 @@
    "next": "7.0.0",
    "published": null,
    "peerRange": ">=9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 35618,
-   "name": "@capacitor-community/generic-oauth2",
-   "version": "7.1.0",
-   "next": null,
-   "published": null,
-   "peerRange": ">=7.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "breaks",
-   "errors": 2,
-   "warnings": 3,
-   "findings": [
-    {
-     "rule": "spm-capacitor-swift-pm",
-     "severity": "error",
-     "file": "Package.swift",
-     "line": 13,
-     "count": 3,
-     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
-     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
-    },
-    {
-     "rule": "spm-cordova-product",
-     "severity": "warning",
-     "file": "Package.swift",
-     "line": 21,
-     "count": 1,
-     "message": "Unconditional Cordova product in Package.swift",
-     "fix": "Remove it"
-    },
-    {
-     "rule": "gradle-proguard-android-txt",
-     "severity": "error",
-     "file": "android/build.gradle",
-     "line": 40,
-     "count": 1,
-     "message": "AGP 9 removed proguard-android.txt",
-     "fix": "getDefaultProguardFile('proguard-android-optimize.txt')"
-    },
-    {
-     "rule": "gradle-project-has-property",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 2,
-     "count": 11,
-     "message": "hasProperty() on project; Gradle 10 will make this an error",
-     "fix": "rootProject.hasProperty(...)"
-    },
-    {
-     "rule": "r8-no-consumer-rules",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 1,
-     "count": 1,
-     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
-     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
-    }
-   ]
-  },
-  {
-   "weekly": 35530,
-   "name": "@capgo/capacitor-app-attest",
-   "version": "9.1.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 35329,
-   "name": "@capgo/capacitor-calendar",
-   "version": "9.1.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 35284,
-   "name": "@capgo/capacitor-file-picker",
-   "version": "9.0.1",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 35034,
-   "name": "@capgo/capacitor-pdf-generator",
-   "version": "9.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 35016,
-   "name": "@capgo/capacitor-file-sharer",
-   "version": "9.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
    "peer": "admits",
    "android": true,
    "ios": true,
@@ -3652,34 +3477,9 @@
    ]
   },
   {
-   "weekly": 34832,
-   "name": "@capgo/capacitor-llm",
-   "version": "9.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "breaks",
-   "errors": 1,
-   "warnings": 0,
-   "findings": [
-    {
-     "rule": "gradle-kotlin-android-plugin",
-     "severity": "error",
-     "file": "android/build.gradle",
-     "line": 43,
-     "count": 1,
-     "message": "Standalone Kotlin plugin applied; AGP 9 bundles Kotlin and the guide says to remove it",
-     "fix": "Remove kotlin-android, kotlin_version, kotlin-stdlib and kotlin-gradle-plugin"
-    }
-   ]
-  },
-  {
-   "weekly": 34721,
-   "name": "@capgo/capacitor-video-player",
-   "version": "10.0.3",
+   "weekly": 34719,
+   "name": "@capgo/capacitor-zebra-datawedge",
+   "version": "9.0.1",
    "next": null,
    "published": null,
    "peerRange": "^9.0.0",
@@ -3692,9 +3492,9 @@
    "findings": []
   },
   {
-   "weekly": 34719,
-   "name": "@capgo/capacitor-zebra-datawedge",
-   "version": "9.0.1",
+   "weekly": 34563,
+   "name": "@capgo/capacitor-launch-navigator",
+   "version": "9.0.0",
    "next": null,
    "published": null,
    "peerRange": "^9.0.0",
@@ -3722,32 +3522,7 @@
    "findings": []
   },
   {
-   "weekly": 34448,
-   "name": "@capgo/capacitor-speech-synthesis",
-   "version": "9.0.2",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "warnings",
-   "errors": 0,
-   "warnings": 1,
-   "findings": [
-    {
-     "rule": "r8-no-consumer-rules",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 1,
-     "count": 1,
-     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
-     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
-    }
-   ]
-  },
-  {
-   "weekly": 34398,
+   "weekly": 34292,
    "name": "@capgo/capacitor-native-audio",
    "version": "9.0.0",
    "next": null,
@@ -3772,38 +3547,8 @@
    ]
   },
   {
-   "weekly": 34384,
-   "name": "@capgo/capacitor-pedometer",
-   "version": "9.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 34339,
-   "name": "@capgo/capacitor-screen-recorder",
-   "version": "9.3.1",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 34034,
-   "name": "@capgo/capacitor-compass",
+   "weekly": 34141,
+   "name": "@capgo/capacitor-file-compressor",
    "version": "9.0.1",
    "next": null,
    "published": null,
@@ -3811,29 +3556,24 @@
    "peer": "admits",
    "android": true,
    "ios": true,
-   "verdict": "ok",
+   "verdict": "warnings",
    "errors": 0,
-   "warnings": 0,
-   "findings": []
+   "warnings": 1,
+   "findings": [
+    {
+     "rule": "r8-no-consumer-rules",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 1,
+     "count": 1,
+     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
+     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
+    }
+   ]
   },
   {
-   "weekly": 34024,
-   "name": "@capgo/capacitor-intercom",
-   "version": "9.1.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 33992,
-   "name": "@capgo/capacitor-fast-sql",
+   "weekly": 34034,
+   "name": "@capgo/capacitor-compass",
    "version": "9.0.1",
    "next": null,
    "published": null,
@@ -3862,8 +3602,8 @@
    "findings": []
   },
   {
-   "weekly": 33857,
-   "name": "@capgo/capacitor-data-storage-sqlite",
+   "weekly": 33854,
+   "name": "@capgo/capacitor-flash",
    "version": "9.0.0",
    "next": null,
    "published": null,
@@ -3877,9 +3617,9 @@
    "findings": []
   },
   {
-   "weekly": 33672,
-   "name": "@capgo/capacitor-keep-awake",
-   "version": "9.0.0",
+   "weekly": 33787,
+   "name": "@capgo/capacitor-is-root",
+   "version": "9.0.1",
    "next": null,
    "published": null,
    "peerRange": "^9.0.0",
@@ -3892,39 +3632,9 @@
    "findings": []
   },
   {
-   "weekly": 33663,
-   "name": "@capgo/capacitor-webview-guardian",
-   "version": "9.1.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 33501,
-   "name": "@capgo/capacitor-privacy-screen",
-   "version": "9.0.2",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 33205,
-   "name": "@capgo/capacitor-pdf-viewer",
-   "version": "9.0.2",
+   "weekly": 33450,
+   "name": "@capgo/capacitor-crisp",
+   "version": "9.0.1",
    "next": null,
    "published": null,
    "peerRange": "^9.0.0",
@@ -3952,24 +3662,9 @@
    "findings": []
   },
   {
-   "weekly": 33072,
-   "name": "@capgo/capacitor-age-range",
+   "weekly": 33030,
+   "name": "@capgo/capacitor-persistent-account",
    "version": "9.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 33022,
-   "name": "@capgo/capacitor-youtube-player",
-   "version": "9.0.3",
    "next": null,
    "published": null,
    "peerRange": "^9.0.0",
@@ -3997,22 +3692,7 @@
    "findings": []
   },
   {
-   "weekly": 32912,
-   "name": "@capgo/capacitor-brightness",
-   "version": "9.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 32517,
+   "weekly": 32689,
    "name": "@capgo/capacitor-date-picker",
    "version": "9.1.1",
    "next": null,
@@ -4027,9 +3707,9 @@
    "findings": []
   },
   {
-   "weekly": 32476,
-   "name": "@capgo/capacitor-native-market",
-   "version": "9.0.0",
+   "weekly": 32674,
+   "name": "@capgo/capacitor-file-picker",
+   "version": "9.0.1",
    "next": null,
    "published": null,
    "peerRange": "^9.0.0",
@@ -4042,38 +3722,8 @@
    "findings": []
   },
   {
-   "weekly": 32378,
-   "name": "@capgo/capacitor-pretty-toast",
-   "version": "9.2.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 32337,
-   "name": "@capgo/capacitor-file",
-   "version": "9.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 32300,
-   "name": "@capgo/capacitor-background-task",
+   "weekly": 32643,
+   "name": "@capgo/capacitor-app-attest",
    "version": "9.1.0",
    "next": null,
    "published": null,
@@ -4087,8 +3737,78 @@
    "findings": []
   },
   {
-   "weekly": 32173,
-   "name": "@capgo/capacitor-mux-player",
+   "weekly": 32520,
+   "name": "@capgo/capacitor-llm",
+   "version": "9.0.0",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "breaks",
+   "errors": 1,
+   "warnings": 0,
+   "findings": [
+    {
+     "rule": "gradle-kotlin-android-plugin",
+     "severity": "error",
+     "file": "android/build.gradle",
+     "line": 43,
+     "count": 1,
+     "message": "Standalone Kotlin plugin applied; AGP 9 bundles Kotlin and the guide says to remove it",
+     "fix": "Remove kotlin-android, kotlin_version, kotlin-stdlib and kotlin-gradle-plugin"
+    }
+   ]
+  },
+  {
+   "weekly": 32503,
+   "name": "@capgo/capacitor-video-player",
+   "version": "10.0.3",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 32455,
+   "name": "@capgo/capacitor-file-sharer",
+   "version": "9.0.0",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 32360,
+   "name": "@capgo/capacitor-calendar",
+   "version": "9.1.0",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 32251,
+   "name": "@capgo/capacitor-speech-synthesis",
    "version": "9.0.2",
    "next": null,
    "published": null,
@@ -4096,14 +3816,39 @@
    "peer": "admits",
    "android": true,
    "ios": true,
+   "verdict": "warnings",
+   "errors": 0,
+   "warnings": 1,
+   "findings": [
+    {
+     "rule": "r8-no-consumer-rules",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 1,
+     "count": 1,
+     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
+     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
+    }
+   ]
+  },
+  {
+   "weekly": 32210,
+   "name": "@capgo/capacitor-fast-sql",
+   "version": "9.0.1",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
    "verdict": "ok",
    "errors": 0,
    "warnings": 0,
    "findings": []
   },
   {
-   "weekly": 32168,
-   "name": "@capgo/capacitor-sim",
+   "weekly": 32183,
+   "name": "@capgo/capacitor-pdf-generator",
    "version": "9.0.0",
    "next": null,
    "published": null,
@@ -4117,9 +3862,9 @@
    "findings": []
   },
   {
-   "weekly": 32163,
-   "name": "@capgo/capacitor-jw-player",
-   "version": "9.0.3",
+   "weekly": 32128,
+   "name": "@capgo/capacitor-pedometer",
+   "version": "9.0.0",
    "next": null,
    "published": null,
    "peerRange": "^9.0.0",
@@ -4132,8 +3877,8 @@
    "findings": []
   },
   {
-   "weekly": 32161,
-   "name": "@capgo/capacitor-device-integrity",
+   "weekly": 32101,
+   "name": "@capgo/capacitor-intercom",
    "version": "9.1.0",
    "next": null,
    "published": null,
@@ -4147,8 +3892,8 @@
    "findings": []
   },
   {
-   "weekly": 32048,
-   "name": "@capgo/capacitor-volume-buttons",
+   "weekly": 31525,
+   "name": "@capgo/capacitor-data-storage-sqlite",
    "version": "9.0.0",
    "next": null,
    "published": null,
@@ -4162,9 +3907,9 @@
    "findings": []
   },
   {
-   "weekly": 32045,
-   "name": "@capgo/capacitor-alarm",
-   "version": "9.0.1",
+   "weekly": 31260,
+   "name": "@capgo/capacitor-screen-recorder",
+   "version": "9.3.1",
    "next": null,
    "published": null,
    "peerRange": "^9.0.0",
@@ -4177,9 +3922,9 @@
    "findings": []
   },
   {
-   "weekly": 31961,
-   "name": "@capgo/capacitor-video-thumbnails",
-   "version": "9.0.1",
+   "weekly": 31244,
+   "name": "@capgo/capacitor-webview-guardian",
+   "version": "9.1.0",
    "next": null,
    "published": null,
    "peerRange": "^9.0.0",
@@ -4192,99 +3937,9 @@
    "findings": []
   },
   {
-   "weekly": 31923,
-   "name": "@capgo/capacitor-home-indicator",
-   "version": "9.0.1",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 31908,
-   "name": "@capgo/capacitor-android-kiosk",
+   "weekly": 31063,
+   "name": "@capgo/capacitor-keep-awake",
    "version": "9.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 31848,
-   "name": "@capgo/capacitor-light-sensor",
-   "version": "9.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 31668,
-   "name": "@capgo/capacitor-asset-cache",
-   "version": "9.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 31647,
-   "name": "@capgo/capacitor-permissions",
-   "version": "9.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 31638,
-   "name": "@capgo/capacitor-network-diagnostics",
-   "version": "9.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 31577,
-   "name": "@capgo/capacitor-uwb",
-   "version": "9.0.1",
    "next": null,
    "published": null,
    "peerRange": "^9.0.0",
@@ -4312,7 +3967,7 @@
    "findings": []
   },
   {
-   "weekly": 30857,
+   "weekly": 31016,
    "name": "@revenuecat/purchases-capacitor-ui",
    "version": "15.2.0",
    "next": null,
@@ -4364,8 +4019,98 @@
    ]
   },
   {
+   "weekly": 31002,
+   "name": "@capgo/capacitor-pdf-viewer",
+   "version": "9.0.2",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 30948,
+   "name": "@capgo/capacitor-privacy-screen",
+   "version": "9.0.2",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
    "weekly": 30822,
    "name": "@capgo/capacitor-bluetooth-low-energy",
+   "version": "9.0.0",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 30551,
+   "name": "@capgo/capacitor-youtube-player",
+   "version": "9.0.3",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 30543,
+   "name": "@capacitor-community/facebook-login",
+   "version": "9.0.0",
+   "next": "8.0.0-1",
+   "published": null,
+   "peerRange": ">=9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 30374,
+   "name": "@capgo/capacitor-brightness",
+   "version": "9.0.0",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 30343,
+   "name": "@capgo/capacitor-age-range",
    "version": "9.0.0",
    "next": null,
    "published": null,
@@ -4409,23 +4154,8 @@
    "findings": []
   },
   {
-   "weekly": 30116,
-   "name": "@capacitor-community/facebook-login",
-   "version": "9.0.0",
-   "next": "8.0.0-1",
-   "published": null,
-   "peerRange": ">=9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 30099,
-   "name": "@capgo/capacitor-nativegeocoder",
+   "weekly": 30049,
+   "name": "@capgo/capacitor-android-sms-retriever",
    "version": "9.0.0",
    "next": null,
    "published": null,
@@ -4439,8 +4169,8 @@
    "findings": []
   },
   {
-   "weekly": 30049,
-   "name": "@capgo/capacitor-android-sms-retriever",
+   "weekly": 30048,
+   "name": "@capgo/capacitor-nativegeocoder",
    "version": "9.0.0",
    "next": null,
    "published": null,
@@ -4499,6 +4229,51 @@
    "findings": []
   },
   {
+   "weekly": 29980,
+   "name": "@capgo/capacitor-native-market",
+   "version": "9.0.0",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 29843,
+   "name": "@capgo/capacitor-pretty-toast",
+   "version": "9.2.0",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 29789,
+   "name": "@capgo/capacitor-file",
+   "version": "9.0.0",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
    "weekly": 29745,
    "name": "@capgo/capacitor-env",
    "version": "9.0.0",
@@ -4529,6 +4304,51 @@
    "findings": []
   },
   {
+   "weekly": 29708,
+   "name": "@capgo/capacitor-background-task",
+   "version": "9.1.0",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 29657,
+   "name": "@capgo/capacitor-video-thumbnails",
+   "version": "9.0.1",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 29623,
+   "name": "@capgo/capacitor-jw-player",
+   "version": "9.0.3",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
    "weekly": 29622,
    "name": "@capgo/capacitor-mock-location-detector",
    "version": "9.0.0",
@@ -4544,9 +4364,9 @@
    "findings": []
   },
   {
-   "weekly": 29604,
-   "name": "@capgo/capacitor-native-loader",
-   "version": "9.0.3",
+   "weekly": 29618,
+   "name": "@capgo/capacitor-device-integrity",
+   "version": "9.1.0",
    "next": null,
    "published": null,
    "peerRange": "^9.0.0",
@@ -4574,8 +4394,98 @@
    "findings": []
   },
   {
+   "weekly": 29554,
+   "name": "@capgo/capacitor-mux-player",
+   "version": "9.0.2",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 29551,
+   "name": "@capgo/capacitor-alarm",
+   "version": "9.0.1",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
    "weekly": 29514,
    "name": "@capgo/capacitor-textinteraction",
+   "version": "9.0.0",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 29508,
+   "name": "@capgo/capacitor-home-indicator",
+   "version": "9.0.1",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 29473,
+   "name": "@capgo/capacitor-sim",
+   "version": "9.0.0",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 29437,
+   "name": "@capgo/capacitor-native-loader",
+   "version": "9.0.3",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 29430,
+   "name": "@capgo/capacitor-volume-buttons",
    "version": "9.0.0",
    "next": null,
    "published": null,
@@ -4604,9 +4514,24 @@
    "findings": []
   },
   {
-   "weekly": 29362,
+   "weekly": 29318,
    "name": "@capgo/capacitor-webview-version-checker",
    "version": "9.1.0",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 29286,
+   "name": "@capgo/capacitor-light-sensor",
+   "version": "9.0.0",
    "next": null,
    "published": null,
    "peerRange": "^9.0.0",
@@ -4649,6 +4574,66 @@
    "findings": []
   },
   {
+   "weekly": 29276,
+   "name": "@capgo/capacitor-android-kiosk",
+   "version": "9.0.0",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 29173,
+   "name": "@capgo/capacitor-uwb",
+   "version": "9.0.1",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 29168,
+   "name": "@capgo/capacitor-permissions",
+   "version": "9.0.0",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
+   "weekly": 29127,
+   "name": "@capgo/capacitor-asset-cache",
+   "version": "9.0.0",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
    "weekly": 29095,
    "name": "@capgo/capacitor-rudderstack",
    "version": "9.0.0",
@@ -4679,65 +4664,19 @@
    "findings": []
   },
   {
-   "weekly": 27798,
-   "name": "@capacitor-community/intercom",
-   "version": "8.0.0",
-   "next": "4.0.0-0",
+   "weekly": 29062,
+   "name": "@capgo/capacitor-network-diagnostics",
+   "version": "9.0.0",
+   "next": null,
    "published": null,
-   "peerRange": ">=8.0.0",
+   "peerRange": "^9.0.0",
    "peer": "admits",
    "android": true,
    "ios": true,
-   "verdict": "breaks",
-   "errors": 2,
-   "warnings": 3,
-   "findings": [
-    {
-     "rule": "spm-capacitor-swift-pm",
-     "severity": "error",
-     "file": "Package.swift",
-     "line": 13,
-     "count": 3,
-     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
-     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
-    },
-    {
-     "rule": "spm-cordova-product",
-     "severity": "warning",
-     "file": "Package.swift",
-     "line": 21,
-     "count": 1,
-     "message": "Unconditional Cordova product in Package.swift",
-     "fix": "Remove it"
-    },
-    {
-     "rule": "gradle-proguard-android-txt",
-     "severity": "error",
-     "file": "android/build.gradle",
-     "line": 34,
-     "count": 1,
-     "message": "AGP 9 removed proguard-android.txt",
-     "fix": "getDefaultProguardFile('proguard-android-optimize.txt')"
-    },
-    {
-     "rule": "gradle-project-has-property",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 2,
-     "count": 8,
-     "message": "hasProperty() on project; Gradle 10 will make this an error",
-     "fix": "rootProject.hasProperty(...)"
-    },
-    {
-     "rule": "r8-no-consumer-rules",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 1,
-     "count": 1,
-     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
-     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
-    }
-   ]
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
   },
   {
    "weekly": 27316,
@@ -4853,7 +4792,68 @@
    ]
   },
   {
-   "weekly": 25421,
+   "weekly": 26045,
+   "name": "@capacitor-community/intercom",
+   "version": "8.0.0",
+   "next": "4.0.0-0",
+   "published": null,
+   "peerRange": ">=8.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "breaks",
+   "errors": 2,
+   "warnings": 3,
+   "findings": [
+    {
+     "rule": "spm-capacitor-swift-pm",
+     "severity": "error",
+     "file": "Package.swift",
+     "line": 13,
+     "count": 3,
+     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
+     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
+    },
+    {
+     "rule": "spm-cordova-product",
+     "severity": "warning",
+     "file": "Package.swift",
+     "line": 21,
+     "count": 1,
+     "message": "Unconditional Cordova product in Package.swift",
+     "fix": "Remove it"
+    },
+    {
+     "rule": "gradle-proguard-android-txt",
+     "severity": "error",
+     "file": "android/build.gradle",
+     "line": 34,
+     "count": 1,
+     "message": "AGP 9 removed proguard-android.txt",
+     "fix": "getDefaultProguardFile('proguard-android-optimize.txt')"
+    },
+    {
+     "rule": "gradle-project-has-property",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 2,
+     "count": 8,
+     "message": "hasProperty() on project; Gradle 10 will make this an error",
+     "fix": "rootProject.hasProperty(...)"
+    },
+    {
+     "rule": "r8-no-consumer-rules",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 1,
+     "count": 1,
+     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
+     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
+    }
+   ]
+  },
+  {
+   "weekly": 25054,
    "name": "@mozartec/capacitor-microphone",
    "version": "7.1.0",
    "next": null,
@@ -4914,7 +4914,7 @@
    ]
   },
   {
-   "weekly": 24033,
+   "weekly": 23924,
    "name": "@onesignal/capacitor-plugin",
    "version": "1.3.0",
    "next": null,
@@ -5027,6 +5027,21 @@
    ]
   },
   {
+   "weekly": 23217,
+   "name": "@capacitor/background-runner",
+   "version": "4.1.0",
+   "next": null,
+   "published": null,
+   "peerRange": ">=9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
+  },
+  {
    "weekly": 23071,
    "name": "@capawesome/capacitor-screen-orientation",
    "version": "8.0.4",
@@ -5079,22 +5094,7 @@
    ]
   },
   {
-   "weekly": 22746,
-   "name": "@capacitor-community/app-icon",
-   "version": "8.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": ">=9.0.0",
-   "peer": "admits",
-   "android": false,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
-  },
-  {
-   "weekly": 22724,
+   "weekly": 22811,
    "name": "@capawesome-team/capacitor-android-foreground-service",
    "version": "8.1.0",
    "next": null,
@@ -5137,14 +5137,14 @@
    ]
   },
   {
-   "weekly": 22697,
-   "name": "@capacitor/background-runner",
-   "version": "4.1.0",
+   "weekly": 22746,
+   "name": "@capacitor-community/app-icon",
+   "version": "8.0.0",
    "next": null,
    "published": null,
    "peerRange": ">=9.0.0",
    "peer": "admits",
-   "android": true,
+   "android": false,
    "ios": true,
    "verdict": "ok",
    "errors": 0,
@@ -5204,6 +5204,58 @@
      "file": "android/build.gradle",
      "line": 2,
      "count": 8,
+     "message": "hasProperty() on project; Gradle 10 will make this an error",
+     "fix": "rootProject.hasProperty(...)"
+    },
+    {
+     "rule": "r8-no-consumer-rules",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 1,
+     "count": 1,
+     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
+     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
+    }
+   ]
+  },
+  {
+   "weekly": 22287,
+   "name": "@capawesome/capacitor-background-task",
+   "version": "8.0.3",
+   "next": null,
+   "published": null,
+   "peerRange": ">=8.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "breaks-spm",
+   "errors": 1,
+   "warnings": 3,
+   "findings": [
+    {
+     "rule": "spm-capacitor-swift-pm",
+     "severity": "error",
+     "file": "Package.swift",
+     "line": 13,
+     "count": 3,
+     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
+     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
+    },
+    {
+     "rule": "spm-cordova-product",
+     "severity": "warning",
+     "file": "Package.swift",
+     "line": 20,
+     "count": 1,
+     "message": "Unconditional Cordova product in Package.swift",
+     "fix": "Remove it"
+    },
+    {
+     "rule": "gradle-project-has-property",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 2,
+     "count": 7,
      "message": "hasProperty() on project; Gradle 10 will make this an error",
      "fix": "rootProject.hasProperty(...)"
     },
@@ -5280,7 +5332,7 @@
    ]
   },
   {
-   "weekly": 21094,
+   "weekly": 21419,
    "name": "@capacitor-firebase/app",
    "version": "8.7.0",
    "next": null,
@@ -5332,46 +5384,19 @@
    ]
   },
   {
-   "weekly": 21031,
-   "name": "@capawesome/capacitor-background-task",
-   "version": "8.0.3",
+   "weekly": 21033,
+   "name": "@capacitor/live-updates",
+   "version": "0.6.0",
    "next": null,
    "published": null,
-   "peerRange": ">=8.0.0",
+   "peerRange": ">=9.0.0",
    "peer": "admits",
    "android": true,
    "ios": true,
-   "verdict": "breaks-spm",
-   "errors": 1,
-   "warnings": 3,
+   "verdict": "warnings",
+   "errors": 0,
+   "warnings": 1,
    "findings": [
-    {
-     "rule": "spm-capacitor-swift-pm",
-     "severity": "error",
-     "file": "Package.swift",
-     "line": 13,
-     "count": 3,
-     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
-     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
-    },
-    {
-     "rule": "spm-cordova-product",
-     "severity": "warning",
-     "file": "Package.swift",
-     "line": 20,
-     "count": 1,
-     "message": "Unconditional Cordova product in Package.swift",
-     "fix": "Remove it"
-    },
-    {
-     "rule": "gradle-project-has-property",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 2,
-     "count": 7,
-     "message": "hasProperty() on project; Gradle 10 will make this an error",
-     "fix": "rootProject.hasProperty(...)"
-    },
     {
      "rule": "r8-no-consumer-rules",
      "severity": "warning",
@@ -5454,32 +5479,7 @@
    ]
   },
   {
-   "weekly": 18159,
-   "name": "@capacitor/live-updates",
-   "version": "0.6.0",
-   "next": null,
-   "published": null,
-   "peerRange": ">=9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "warnings",
-   "errors": 0,
-   "warnings": 1,
-   "findings": [
-    {
-     "rule": "r8-no-consumer-rules",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 1,
-     "count": 1,
-     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
-     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
-    }
-   ]
-  },
-  {
-   "weekly": 17313,
+   "weekly": 17077,
    "name": "capacitor-plugin-cdv-purchase",
    "version": "13.20.1",
    "next": null,
@@ -5529,6 +5529,21 @@
      "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
     }
    ]
+  },
+  {
+   "weekly": 16984,
+   "name": "@independo/capacitor-voice-recorder",
+   "version": "9.1.0",
+   "next": null,
+   "published": null,
+   "peerRange": ">=9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
   },
   {
    "weekly": 16925,
@@ -5581,21 +5596,6 @@
      "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
     }
    ]
-  },
-  {
-   "weekly": 16352,
-   "name": "@independo/capacitor-voice-recorder",
-   "version": "9.1.0",
-   "next": null,
-   "published": null,
-   "peerRange": ">=9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
   },
   {
    "weekly": 16234,
@@ -5659,7 +5659,7 @@
    ]
   },
   {
-   "weekly": 16163,
+   "weekly": 15793,
    "name": "@capacitor-community/native-audio",
    "version": "8.0.0",
    "next": "4.0.0-0",
@@ -5720,7 +5720,7 @@
    ]
   },
   {
-   "weekly": 14122,
+   "weekly": 14444,
    "name": "capacitor-health",
    "version": "8.4.0",
    "next": null,
@@ -6168,7 +6168,7 @@
    ]
   },
   {
-   "weekly": 11534,
+   "weekly": 11052,
    "name": "send-intent",
    "version": "7.0.0",
    "next": null,
@@ -6229,61 +6229,25 @@
    ]
   },
   {
-   "weekly": 10979,
-   "name": "@capawesome/capacitor-posthog",
-   "version": "8.6.2",
+   "weekly": 10889,
+   "name": "@capacitor-mlkit/text-recognition",
+   "version": "8.2.2",
    "next": null,
    "published": null,
    "peerRange": ">=8.0.0",
    "peer": "admits",
    "android": true,
    "ios": true,
-   "verdict": "breaks",
-   "errors": 2,
-   "warnings": 4,
+   "verdict": "warnings",
+   "errors": 0,
+   "warnings": 2,
    "findings": [
-    {
-     "rule": "spm-capacitor-swift-pm",
-     "severity": "error",
-     "file": "Package.swift",
-     "line": 13,
-     "count": 3,
-     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
-     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
-    },
-    {
-     "rule": "spm-cordova-product",
-     "severity": "warning",
-     "file": "Package.swift",
-     "line": 21,
-     "count": 1,
-     "message": "Unconditional Cordova product in Package.swift",
-     "fix": "Remove it"
-    },
-    {
-     "rule": "gradle-kotlin-android-plugin",
-     "severity": "error",
-     "file": "android/build.gradle",
-     "line": 20,
-     "count": 2,
-     "message": "Standalone Kotlin plugin applied; AGP 9 bundles Kotlin and the guide says to remove it",
-     "fix": "Remove kotlin-android, kotlin_version, kotlin-stdlib and kotlin-gradle-plugin"
-    },
-    {
-     "rule": "gradle-core-ktx",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 68,
-     "count": 1,
-     "message": "core-ktx is now a compatibility stub",
-     "fix": "androidx.core:core"
-    },
     {
      "rule": "gradle-project-has-property",
      "severity": "warning",
      "file": "android/build.gradle",
-     "line": 4,
-     "count": 10,
+     "line": 2,
+     "count": 12,
      "message": "hasProperty() on project; Gradle 10 will make this an error",
      "fix": "rootProject.hasProperty(...)"
     },
@@ -6396,25 +6360,61 @@
    ]
   },
   {
-   "weekly": 10670,
-   "name": "@capacitor-mlkit/text-recognition",
-   "version": "8.2.2",
+   "weekly": 10443,
+   "name": "@capawesome/capacitor-posthog",
+   "version": "8.6.2",
    "next": null,
    "published": null,
    "peerRange": ">=8.0.0",
    "peer": "admits",
    "android": true,
    "ios": true,
-   "verdict": "warnings",
-   "errors": 0,
-   "warnings": 2,
+   "verdict": "breaks",
+   "errors": 2,
+   "warnings": 4,
    "findings": [
+    {
+     "rule": "spm-capacitor-swift-pm",
+     "severity": "error",
+     "file": "Package.swift",
+     "line": 13,
+     "count": 3,
+     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
+     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
+    },
+    {
+     "rule": "spm-cordova-product",
+     "severity": "warning",
+     "file": "Package.swift",
+     "line": 21,
+     "count": 1,
+     "message": "Unconditional Cordova product in Package.swift",
+     "fix": "Remove it"
+    },
+    {
+     "rule": "gradle-kotlin-android-plugin",
+     "severity": "error",
+     "file": "android/build.gradle",
+     "line": 20,
+     "count": 2,
+     "message": "Standalone Kotlin plugin applied; AGP 9 bundles Kotlin and the guide says to remove it",
+     "fix": "Remove kotlin-android, kotlin_version, kotlin-stdlib and kotlin-gradle-plugin"
+    },
+    {
+     "rule": "gradle-core-ktx",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 68,
+     "count": 1,
+     "message": "core-ktx is now a compatibility stub",
+     "fix": "androidx.core:core"
+    },
     {
      "rule": "gradle-project-has-property",
      "severity": "warning",
      "file": "android/build.gradle",
-     "line": 2,
-     "count": 12,
+     "line": 4,
+     "count": 10,
      "message": "hasProperty() on project; Gradle 10 will make this an error",
      "fix": "rootProject.hasProperty(...)"
     },
@@ -6577,49 +6577,6 @@
    ]
   },
   {
-   "weekly": 9980,
-   "name": "@cwoebker/capacitor-start-navigation",
-   "version": "7.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": ">=7.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "breaks",
-   "errors": 1,
-   "warnings": 2,
-   "findings": [
-    {
-     "rule": "gradle-proguard-android-txt",
-     "severity": "error",
-     "file": "android/build.gradle",
-     "line": 34,
-     "count": 1,
-     "message": "AGP 9 removed proguard-android.txt",
-     "fix": "getDefaultProguardFile('proguard-android-optimize.txt')"
-    },
-    {
-     "rule": "gradle-project-has-property",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 2,
-     "count": 7,
-     "message": "hasProperty() on project; Gradle 10 will make this an error",
-     "fix": "rootProject.hasProperty(...)"
-    },
-    {
-     "rule": "r8-no-consumer-rules",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 1,
-     "count": 1,
-     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
-     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
-    }
-   ]
-  },
-  {
    "weekly": 9931,
    "name": "capacitor-datawedge",
    "version": "0.3.5",
@@ -6663,7 +6620,7 @@
    ]
   },
   {
-   "weekly": 9389,
+   "weekly": 9908,
    "name": "@capawesome/capacitor-android-dark-mode-support",
    "version": "8.0.1",
    "next": null,
@@ -6697,7 +6654,7 @@
    ]
   },
   {
-   "weekly": 9292,
+   "weekly": 9747,
    "name": "@capawesome/capacitor-age-signals",
    "version": "0.5.2",
    "next": null,
@@ -6734,6 +6691,49 @@
      "file": "android/build.gradle",
      "line": 2,
      "count": 8,
+     "message": "hasProperty() on project; Gradle 10 will make this an error",
+     "fix": "rootProject.hasProperty(...)"
+    },
+    {
+     "rule": "r8-no-consumer-rules",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 1,
+     "count": 1,
+     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
+     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
+    }
+   ]
+  },
+  {
+   "weekly": 9322,
+   "name": "@cwoebker/capacitor-start-navigation",
+   "version": "7.0.0",
+   "next": null,
+   "published": null,
+   "peerRange": ">=7.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "breaks",
+   "errors": 1,
+   "warnings": 2,
+   "findings": [
+    {
+     "rule": "gradle-proguard-android-txt",
+     "severity": "error",
+     "file": "android/build.gradle",
+     "line": 34,
+     "count": 1,
+     "message": "AGP 9 removed proguard-android.txt",
+     "fix": "getDefaultProguardFile('proguard-android-optimize.txt')"
+    },
+    {
+     "rule": "gradle-project-has-property",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 2,
+     "count": 7,
      "message": "hasProperty() on project; Gradle 10 will make this an error",
      "fix": "rootProject.hasProperty(...)"
     },
@@ -6884,6 +6884,58 @@
    "errors": 0,
    "warnings": 0,
    "findings": []
+  },
+  {
+   "weekly": 8099,
+   "name": "@capawesome-team/capacitor-datetime-picker",
+   "version": "8.2.0",
+   "next": null,
+   "published": null,
+   "peerRange": ">=8.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "breaks-spm",
+   "errors": 1,
+   "warnings": 3,
+   "findings": [
+    {
+     "rule": "spm-capacitor-swift-pm",
+     "severity": "error",
+     "file": "Package.swift",
+     "line": 13,
+     "count": 3,
+     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
+     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
+    },
+    {
+     "rule": "spm-cordova-product",
+     "severity": "warning",
+     "file": "Package.swift",
+     "line": 20,
+     "count": 1,
+     "message": "Unconditional Cordova product in Package.swift",
+     "fix": "Remove it"
+    },
+    {
+     "rule": "gradle-project-has-property",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 2,
+     "count": 7,
+     "message": "hasProperty() on project; Gradle 10 will make this an error",
+     "fix": "rootProject.hasProperty(...)"
+    },
+    {
+     "rule": "r8-no-consumer-rules",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 1,
+     "count": 1,
+     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
+     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
+    }
+   ]
   },
   {
    "weekly": 8044,
@@ -7052,58 +7104,6 @@
    "errors": 0,
    "warnings": 0,
    "findings": []
-  },
-  {
-   "weekly": 7571,
-   "name": "@capawesome-team/capacitor-datetime-picker",
-   "version": "8.2.0",
-   "next": null,
-   "published": null,
-   "peerRange": ">=8.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "breaks-spm",
-   "errors": 1,
-   "warnings": 3,
-   "findings": [
-    {
-     "rule": "spm-capacitor-swift-pm",
-     "severity": "error",
-     "file": "Package.swift",
-     "line": 13,
-     "count": 3,
-     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
-     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
-    },
-    {
-     "rule": "spm-cordova-product",
-     "severity": "warning",
-     "file": "Package.swift",
-     "line": 20,
-     "count": 1,
-     "message": "Unconditional Cordova product in Package.swift",
-     "fix": "Remove it"
-    },
-    {
-     "rule": "gradle-project-has-property",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 2,
-     "count": 7,
-     "message": "hasProperty() on project; Gradle 10 will make this an error",
-     "fix": "rootProject.hasProperty(...)"
-    },
-    {
-     "rule": "r8-no-consumer-rules",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 1,
-     "count": 1,
-     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
-     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
-    }
-   ]
   },
   {
    "weekly": 7182,
@@ -7612,67 +7612,6 @@
    ]
   },
   {
-   "weekly": 6576,
-   "name": "@mindlib-capacitor/send-intent",
-   "version": "8.0.6",
-   "next": null,
-   "published": null,
-   "peerRange": ">=8.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "breaks",
-   "errors": 2,
-   "warnings": 3,
-   "findings": [
-    {
-     "rule": "spm-capacitor-swift-pm",
-     "severity": "error",
-     "file": "Package.swift",
-     "line": 13,
-     "count": 3,
-     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
-     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
-    },
-    {
-     "rule": "spm-cordova-product",
-     "severity": "warning",
-     "file": "Package.swift",
-     "line": 20,
-     "count": 1,
-     "message": "Unconditional Cordova product in Package.swift",
-     "fix": "Remove it"
-    },
-    {
-     "rule": "gradle-proguard-android-txt",
-     "severity": "error",
-     "file": "android/build.gradle",
-     "line": 54,
-     "count": 1,
-     "message": "AGP 9 removed proguard-android.txt",
-     "fix": "getDefaultProguardFile('proguard-android-optimize.txt')"
-    },
-    {
-     "rule": "gradle-project-has-property",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 5,
-     "count": 18,
-     "message": "hasProperty() on project; Gradle 10 will make this an error",
-     "fix": "rootProject.hasProperty(...)"
-    },
-    {
-     "rule": "r8-no-consumer-rules",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 1,
-     "count": 1,
-     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
-     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
-    }
-   ]
-  },
-  {
    "weekly": 6540,
    "name": "@capacitor-community/photoviewer",
    "version": "8.0.1",
@@ -8061,6 +8000,67 @@
    ]
   },
   {
+   "weekly": 5333,
+   "name": "@mindlib-capacitor/send-intent",
+   "version": "8.0.6",
+   "next": null,
+   "published": null,
+   "peerRange": ">=8.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "breaks",
+   "errors": 2,
+   "warnings": 3,
+   "findings": [
+    {
+     "rule": "spm-capacitor-swift-pm",
+     "severity": "error",
+     "file": "Package.swift",
+     "line": 13,
+     "count": 3,
+     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
+     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
+    },
+    {
+     "rule": "spm-cordova-product",
+     "severity": "warning",
+     "file": "Package.swift",
+     "line": 20,
+     "count": 1,
+     "message": "Unconditional Cordova product in Package.swift",
+     "fix": "Remove it"
+    },
+    {
+     "rule": "gradle-proguard-android-txt",
+     "severity": "error",
+     "file": "android/build.gradle",
+     "line": 54,
+     "count": 1,
+     "message": "AGP 9 removed proguard-android.txt",
+     "fix": "getDefaultProguardFile('proguard-android-optimize.txt')"
+    },
+    {
+     "rule": "gradle-project-has-property",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 5,
+     "count": 18,
+     "message": "hasProperty() on project; Gradle 10 will make this an error",
+     "fix": "rootProject.hasProperty(...)"
+    },
+    {
+     "rule": "r8-no-consumer-rules",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 1,
+     "count": 1,
+     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
+     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
+    }
+   ]
+  },
+  {
    "weekly": 5113,
    "name": "@capawesome/capacitor-settings-launcher",
    "version": "0.1.2",
@@ -8167,6 +8167,40 @@
      "count": 1,
      "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
      "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
+    }
+   ]
+  },
+  {
+   "weekly": 4679,
+   "name": "@flomentumsolutions/capacitor-health-extended",
+   "version": "0.9.5",
+   "next": null,
+   "published": null,
+   "peerRange": ">=9.0.0-beta.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "breaks",
+   "errors": 1,
+   "warnings": 1,
+   "findings": [
+    {
+     "rule": "gradle-project-has-property",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 4,
+     "count": 7,
+     "message": "hasProperty() on project; Gradle 10 will make this an error",
+     "fix": "rootProject.hasProperty(...)"
+    },
+    {
+     "rule": "android-has-permission",
+     "severity": "error",
+     "file": "android/src/main/java/com/flomentumsolutions/capacitor-health-extended/HealthPlugin.kt",
+     "line": 510,
+     "count": 43,
+     "message": "Plugin.hasPermission(String) was removed",
+     "fix": "getPermissionState(alias) or ActivityCompat.checkSelfPermission(...)"
     }
    ]
   },
@@ -8347,7 +8381,7 @@
   {
    "weekly": 4403,
    "name": "@tanstack-ai-browser/mlkit",
-   "version": "0.3.33",
+   "version": "0.3.34",
    "next": null,
    "published": null,
    "peerRange": "^9.0.0",
@@ -8366,40 +8400,6 @@
      "count": 1,
      "message": "Standalone Kotlin plugin applied; AGP 9 bundles Kotlin and the guide says to remove it",
      "fix": "Remove kotlin-android, kotlin_version, kotlin-stdlib and kotlin-gradle-plugin"
-    }
-   ]
-  },
-  {
-   "weekly": 4367,
-   "name": "@flomentumsolutions/capacitor-health-extended",
-   "version": "0.9.5",
-   "next": null,
-   "published": null,
-   "peerRange": ">=9.0.0-beta.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "breaks",
-   "errors": 1,
-   "warnings": 1,
-   "findings": [
-    {
-     "rule": "gradle-project-has-property",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 4,
-     "count": 7,
-     "message": "hasProperty() on project; Gradle 10 will make this an error",
-     "fix": "rootProject.hasProperty(...)"
-    },
-    {
-     "rule": "android-has-permission",
-     "severity": "error",
-     "file": "android/src/main/java/com/flomentumsolutions/capacitor-health-extended/HealthPlugin.kt",
-     "line": 510,
-     "count": 43,
-     "message": "Plugin.hasPermission(String) was removed",
-     "fix": "getPermissionState(alias) or ActivityCompat.checkSelfPermission(...)"
     }
    ]
   },
@@ -8473,7 +8473,7 @@
   {
    "weekly": 4219,
    "name": "@tanstack-ai-browser/afm",
-   "version": "0.3.33",
+   "version": "0.3.34",
    "next": null,
    "published": null,
    "peerRange": "^9.0.0",
@@ -9106,9 +9106,9 @@
    ]
   },
   {
-   "weekly": 3341,
+   "weekly": 3357,
    "name": "@happyvertical/smrt-capacitor-session",
-   "version": "0.78.6",
+   "version": "0.78.9",
    "next": null,
    "published": null,
    "peerRange": ">=8.0.0",
@@ -9124,67 +9124,6 @@
      "severity": "warning",
      "file": "android/build.gradle",
      "line": 3,
-     "count": 7,
-     "message": "hasProperty() on project; Gradle 10 will make this an error",
-     "fix": "rootProject.hasProperty(...)"
-    },
-    {
-     "rule": "r8-no-consumer-rules",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 1,
-     "count": 1,
-     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
-     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
-    }
-   ]
-  },
-  {
-   "weekly": 3333,
-   "name": "capacitor-tcp-socket",
-   "version": "8.0.0",
-   "next": null,
-   "published": null,
-   "peerRange": ">=7.0.0 <9.0.0",
-   "peer": "excludes",
-   "android": true,
-   "ios": true,
-   "verdict": "breaks",
-   "errors": 2,
-   "warnings": 3,
-   "findings": [
-    {
-     "rule": "spm-capacitor-swift-pm",
-     "severity": "error",
-     "file": "Package.swift",
-     "line": 9,
-     "count": 3,
-     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
-     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
-    },
-    {
-     "rule": "spm-cordova-product",
-     "severity": "warning",
-     "file": "Package.swift",
-     "line": 16,
-     "count": 1,
-     "message": "Unconditional Cordova product in Package.swift",
-     "fix": "Remove it"
-    },
-    {
-     "rule": "gradle-proguard-android-txt",
-     "severity": "error",
-     "file": "android/build.gradle",
-     "line": 34,
-     "count": 1,
-     "message": "AGP 9 removed proguard-android.txt",
-     "fix": "getDefaultProguardFile('proguard-android-optimize.txt')"
-    },
-    {
-     "rule": "gradle-project-has-property",
-     "severity": "warning",
-     "file": "android/build.gradle",
-     "line": 2,
      "count": 7,
      "message": "hasProperty() on project; Gradle 10 will make this an error",
      "fix": "rootProject.hasProperty(...)"
@@ -9736,6 +9675,67 @@
    "findings": []
   },
   {
+   "weekly": 2742,
+   "name": "capacitor-tcp-socket",
+   "version": "8.0.0",
+   "next": null,
+   "published": null,
+   "peerRange": ">=7.0.0 <9.0.0",
+   "peer": "excludes",
+   "android": true,
+   "ios": true,
+   "verdict": "breaks",
+   "errors": 2,
+   "warnings": 3,
+   "findings": [
+    {
+     "rule": "spm-capacitor-swift-pm",
+     "severity": "error",
+     "file": "Package.swift",
+     "line": 9,
+     "count": 3,
+     "message": "Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager)",
+     "fix": "Depend on https://github.com/ionic-team/capacitor.git from: \"9.0.0\", product package \"capacitor\""
+    },
+    {
+     "rule": "spm-cordova-product",
+     "severity": "warning",
+     "file": "Package.swift",
+     "line": 16,
+     "count": 1,
+     "message": "Unconditional Cordova product in Package.swift",
+     "fix": "Remove it"
+    },
+    {
+     "rule": "gradle-proguard-android-txt",
+     "severity": "error",
+     "file": "android/build.gradle",
+     "line": 34,
+     "count": 1,
+     "message": "AGP 9 removed proguard-android.txt",
+     "fix": "getDefaultProguardFile('proguard-android-optimize.txt')"
+    },
+    {
+     "rule": "gradle-project-has-property",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 2,
+     "count": 7,
+     "message": "hasProperty() on project; Gradle 10 will make this an error",
+     "fix": "rootProject.hasProperty(...)"
+    },
+    {
+     "rule": "r8-no-consumer-rules",
+     "severity": "warning",
+     "file": "android/build.gradle",
+     "line": 1,
+     "count": 1,
+     "message": "No consumerProguardFiles: Capacitor 9 apps run R8 in release by default, and classes the plugin reaches by reflection can be stripped",
+     "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
+    }
+   ]
+  },
+  {
    "weekly": 2739,
    "name": "@jofr/capacitor-media-session",
    "version": "4.0.0",
@@ -9777,6 +9777,21 @@
      "fix": "Ship android/proguard-rules.pro via consumerProguardFiles and test with minifyEnabled true"
     }
    ]
+  },
+  {
+   "weekly": 2687,
+   "name": "@capgo/capacitor-stripe-terminal",
+   "version": "9.1.0",
+   "next": null,
+   "published": null,
+   "peerRange": "^9.0.0",
+   "peer": "admits",
+   "android": true,
+   "ios": true,
+   "verdict": "ok",
+   "errors": 0,
+   "warnings": 0,
+   "findings": []
   },
   {
    "weekly": 2663,
@@ -10245,21 +10260,6 @@
      "fix": "rootProject.hasProperty(...)"
     }
    ]
-  },
-  {
-   "weekly": 2384,
-   "name": "@capgo/capacitor-stripe-terminal",
-   "version": "9.1.0",
-   "next": null,
-   "published": null,
-   "peerRange": "^9.0.0",
-   "peer": "admits",
-   "android": true,
-   "ios": true,
-   "verdict": "ok",
-   "errors": 0,
-   "warnings": 0,
-   "findings": []
   },
   {
    "weekly": 2383,
