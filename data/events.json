@@ -1,1 +1,486 @@
-[]
+[
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-firebase/messaging",
+  "from": "breaks-spm",
+  "to": "warnings",
+  "version": "9.0.0",
+  "prevVersion": "8.7.0",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-badge",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.0.4",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-community/keep-awake",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.0.1",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-community/sqlite",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.1.1",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-app-update",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.1.1",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-mlkit/barcode-scanning",
+  "from": "warnings",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.2.2",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-file-picker",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.1.1",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-firebase/authentication",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.7.0",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-live-update",
+  "from": "breaks",
+  "to": "ok",
+  "version": "9.0.2",
+  "prevVersion": "8.10.0",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-community/bluetooth-le",
+  "from": "breaks",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.4.0",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-community/speech-recognition",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.0.0",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-community/text-to-speech",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.0.2",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-android-edge-to-edge-support",
+  "from": "warnings",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.0.8",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-firebase/analytics",
+  "from": "breaks-spm",
+  "to": "warnings",
+  "version": "9.0.0",
+  "prevVersion": "8.7.0",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-firebase/crashlytics",
+  "from": "breaks-spm",
+  "to": "warnings",
+  "version": "9.0.0",
+  "prevVersion": "8.7.0",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-app-review",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.1.0",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome-team/capacitor-file-opener",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.1.1",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-app-shortcuts",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.0.3",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-firebase/app-check",
+  "from": "breaks-spm",
+  "to": "warnings",
+  "version": "9.0.0",
+  "prevVersion": "8.7.0",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-apple-sign-in",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "0.1.5",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-community/privacy-screen",
+  "from": "breaks",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.0.0",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-google-sign-in",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "0.1.4",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-mlkit/document-scanner",
+  "from": "warnings",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.2.2",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-firebase/remote-config",
+  "from": "breaks-spm",
+  "to": "warnings",
+  "version": "9.0.0",
+  "prevVersion": "8.7.0",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-screen-orientation",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.0.4",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-firebase/app",
+  "from": "breaks-spm",
+  "to": "warnings",
+  "version": "9.0.0",
+  "prevVersion": "8.7.0",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-background-task",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.0.3",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-passkeys",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "0.1.3",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-community/native-audio",
+  "from": "breaks",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.0.0",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-photo-manipulator",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "0.1.3",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-firebase/performance",
+  "from": "breaks-spm",
+  "to": "warnings",
+  "version": "9.0.0",
+  "prevVersion": "8.7.0",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-mlkit/text-recognition",
+  "from": "warnings",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.2.2",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-posthog",
+  "from": "breaks",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.6.2",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-age-signals",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "0.6.0",
+  "prevVersion": "0.5.2",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-android-dark-mode-support",
+  "from": "warnings",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.0.1",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome-team/capacitor-android-battery-optimization",
+  "from": "warnings",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.0.1",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome-team/capacitor-datetime-picker",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.2.0",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-firebase/firestore",
+  "from": "breaks-spm",
+  "to": "warnings",
+  "version": "9.0.0",
+  "prevVersion": "8.7.0",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-community/photoviewer",
+  "from": "breaks",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.0.1",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-audio-session",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "0.1.2",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-settings-launcher",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "0.1.2",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-tab-bar",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "0.2.0",
+  "prevVersion": "0.1.0",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@whiteguru/capacitor-plugin-video-editor",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.1",
+  "prevVersion": "8.0.4",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-managed-configurations",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.0.2",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-keep-awake",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "0.1.3",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-torch",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.0.2",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-firebase/storage",
+  "from": "breaks-spm",
+  "to": "warnings",
+  "version": "9.0.0",
+  "prevVersion": "8.7.0",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capacitor-mlkit/translation",
+  "from": "warnings",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.2.2",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@blueid/access-capacitor",
+  "from": null,
+  "to": "peer-only",
+  "version": "12.72.0",
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-screenshot",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "8.0.3",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-network",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "0.1.5",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-youtube-player",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "0.2.0",
+  "prevVersion": "0.1.6",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "@capawesome/capacitor-password-autofill",
+  "from": "breaks-spm",
+  "to": "ok",
+  "version": "9.0.0",
+  "prevVersion": "0.1.2",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-16T16:21:30.452Z",
+  "name": "capacitor-biometric-authentication",
+  "from": null,
+  "to": "breaks",
+  "version": "2.3.3",
+  "kind": "added"
+ }
+]
