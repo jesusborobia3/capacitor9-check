@@ -87,10 +87,12 @@ function html (idx, events) {
 <link rel="alternate" type="application/rss+xml" title="Capacitor 9 plugin verdict changes" href="feed.xml">
 <style>
 body{font:15px/1.45 system-ui,sans-serif;max-width:1200px;margin:2em auto;padding:0 1em;color:#222}
-table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #ddd;padding:.4em;vertical-align:top;text-align:left}td.n{text-align:right;white-space:nowrap}
+table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #ddd;padding:.4em;vertical-align:top;text-align:left}td.n{text-align:right;white-space:nowrap}td:last-child{overflow-wrap:anywhere}
 .st{padding:.1em .4em;border-radius:3px;white-space:nowrap}.ok{background:#d9f2d9}.warnings{background:#eef3c8}.peer-only{background:#fff1c2}.breaks-spm{background:#fbd9b5}.breaks{background:#f7c6c6}
 .flag{color:#b00;font-size:85%}.nx{color:#06c;font-size:85%}.muted{color:#777}.e{color:#900}.w{color:#7a5a00}
 button{margin:.1em;cursor:pointer}button.on{font-weight:bold}tr:target{outline:2px solid #36c}input,select{padding:.3em}code{font-size:90%}
+/* phones: one card per row instead of a table wider than the screen */
+@media (max-width:700px){thead{display:none}table,tbody,tr,td{display:block}tr[hidden]{display:none}tr{border-bottom:1px solid #8886;padding:.6em 0}td,td.n,td.num{border:0;padding:.1em 0;text-align:left;overflow-wrap:anywhere}td:empty{display:none}td:nth-child(5):not(:empty)::before{content:"Findings: ";font-size:85%;opacity:.7}td:nth-child(2):not(:empty)::before{content:"Weekly downloads: ";font-size:85%;opacity:.7}td:nth-child(4):not(:empty)::before{content:"Peer @capacitor/core: ";font-size:85%;opacity:.7}}
 </style></head><body>
 <h1>Capacitor 9 plugin check</h1>
 <p>Capacitor 9 removed a long list of Android and iOS plugin APIs, moved to AGP 9 and Gradle 9 and renamed the Swift package
@@ -108,9 +110,9 @@ covers what the guides list. Check your own app: <code>npx github:jesusborobia3/
 <a href="${REPO}#github-action">GitHub Action</a>. Wrong row? <a href="${REPO}/issues">Open an issue</a>.
 · <a href="feed.xml">RSS of changes</a> · <a href="index.json">JSON</a></small></p>
 ${recent ? `<h2>Recent changes</h2><ul>${recent}</ul>` : ''}
-<p>${vbtn} <select id="own"><option value="all">official + community</option><option value="official">official @capacitor/*</option><option value="community">community</option></select>
+<p>${vbtn} <select id="own" aria-label="Publisher"><option value="all">official + community</option><option value="official">official @capacitor/*</option><option value="community">community</option></select>
 <label><input id="sil" type="checkbox"> only "installs without warning"</label>
-<input id="q" type="search" placeholder="Filter by name"></p>
+<input id="q" type="search" placeholder="Filter by name" aria-label="Filter by name"></p>
 <table><thead><tr><th>Plugin</th><th>Weekly</th><th>Verdict</th><th>Peer @capacitor/core</th><th>Findings (hover for the fix)</th></tr></thead>
 <tbody>
 ${plugins.map(row).join('\n')}
