@@ -45,7 +45,7 @@ function silent (p) {
 
 function findingsCell (p) {
   if (!p.findings || !p.findings.length) return '<span class="muted">none</span>'
-  return p.findings.map((f) => `<span class="${f.severity === 'error' ? 'e' : 'w'}" title="Fix: ${esc(f.fix)}">${f.severity === 'error' ? '✗' : '!'} <code>${esc(f.file)}:${esc(f.line)}</code>${f.count > 1 ? ` <small>(+${f.count - 1})</small>` : ''} ${esc(f.message)}</span>`).join('<br>')
+  return p.findings.map((f) => `<span class="${f.severity === 'error' ? 'e' : 'w'}">${f.severity === 'error' ? '✗' : '!'} <code>${esc(f.file)}:${esc(f.line)}</code>${f.count > 1 ? ` <small>(+${f.count - 1})</small>` : ''} ${esc(f.message)}</span>${f.fix ? `<details class="fix"><summary>Fix</summary>${esc(f.fix)}</details>` : '<br>'}`).join('')
 }
 
 function row (p) {
@@ -92,6 +92,7 @@ table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid #ddd;pad
 .flag{color:#b00;font-size:85%}.nx{color:#06c;font-size:85%}.muted{color:#777}.e{color:#900}.w{color:#7a5a00}
 button{margin:.1em;cursor:pointer}button.on{font-weight:bold}tr:target{outline:2px solid #36c}input,select{padding:.3em}code{font-size:90%}
 /* phones: one card per row instead of a table wider than the screen */
+.fix{margin:0 0 .4em 1.2em;font-size:90%}.fix summary{cursor:pointer;padding:.15em 0;width:max-content}
 @media (max-width:700px){thead{display:none}table,tbody,tr,td{display:block}tr[hidden]{display:none}tr{border-bottom:1px solid #8886;padding:.6em 0}td,td.n,td.num{border:0;padding:.1em 0;text-align:left;overflow-wrap:anywhere}td:empty{display:none}td:nth-child(5):not(:empty)::before{content:"Findings: ";font-size:85%;opacity:.7}td:nth-child(2):not(:empty)::before{content:"Weekly downloads: ";font-size:85%;opacity:.7}td:nth-child(4):not(:empty)::before{content:"Peer @capacitor/core: ";font-size:85%;opacity:.7}}
 </style></head><body>
 <h1>Capacitor 9 plugin check</h1>

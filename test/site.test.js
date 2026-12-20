@@ -98,6 +98,7 @@ test('build writes the site from the real data', () => {
   for (const f of ['index.html', 'feed.xml', 'index.json', 'events.json', '.nojekyll']) assert.ok(fs.existsSync(path.join(out, f)), f)
   const page = fs.readFileSync(path.join(out, 'index.html'), 'utf8')
   assert.ok(!/\/home\/|\/tmp\//.test(page), 'no local paths in the page')
+  assert.ok(page.includes('<details class="fix"><summary>Fix</summary>') && !page.includes('title="Fix:'), 'fixes do not need a mouse')
   const ids = [...page.matchAll(/<tr id="([^"]+)"/g)].map((m) => m[1])
   assert.strictEqual(ids.length, r.plugins)
   assert.strictEqual(new Set(ids).size, ids.length, 'anchors are unique')
