@@ -21,6 +21,8 @@ SPM    @capacitor-community/sqlite@8.1.1  (peer >=8.0.0 admits target; 1 errors,
        x node_modules/@capacitor-community/sqlite/Package.swift:13 (+2 more)  Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager). Fix: ...
 ```
 
+Yarn Plug'n'Play installs (`.pnp.cjs`) are not supported. The CLI reports this on stderr and exits with code 2 instead of returning an empty scan. Set `nodeLinker: node-modules` in `.yarnrc.yml`, run `yarn install`, and then rerun the check.
+
 ## GitHub Action
 
 ```yaml
