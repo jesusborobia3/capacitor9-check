@@ -1,14 +1,15 @@
 #!/usr/bin/env node
 'use strict'
 const path = require('path')
-const { scanProject, isIgnored, readIgnoreFile } = require('../src/scan')
+const { scanProject, scanApp, isIgnored, readIgnoreFile } = require('../src/scan')
 
-const HELP = `Usage: capacitor9-check [dir] [--target 9.0.0] [--format text|json|github|markdown] [--fail-on error|warning|none] [--ignore <pkg[@range]>]...
+const HELP = `Usage: capacitor9-check [dir] [--app] [--target 9.0.0] [--format text|json|github|markdown] [--fail-on error|warning|none] [--ignore <pkg[@range]>]...
 
 Scans the Capacitor plugins installed in <dir>/node_modules (run npm ci first) for the
 Android/iOS APIs and build settings that Capacitor 9 removed, and for peer ranges that
 exclude Capacitor 9. Static text search: it does not compile anything.
 
+--app also checks the app's Android and iOS build files, not its source code.
 --ignore skips a plugin you already patched, by name or name@range (repeatable, or comma separated).
 The same list can live in "ignore" in <dir>/.capacitor9-check.json.`
 
@@ -17,6 +18,7 @@ function parseArgs (argv) {
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i]
     if (a === '-h' || a === '--help') o.help = true
+    else if (a === '--app') o.app = true
     else if (a === '--target') o.target = argv[++i]
     else if (a === '--format') o.format = argv[++i]
     else if (a === '--fail-on') o.failOn = argv[++i]
@@ -40,14 +42,23 @@ function peerText (r) {
   return `peer ${r.peerRange} ${r.peer === 'excludes' ? 'excludes' : r.peer === 'admits' ? 'admits' : '?'} target`
 }
 
-function renderText (results, o) {
+function textFinding (file, f) {
+  return `       ${f.severity === 'error' ? 'x' : '!'} ${file}:${f.line}${f.count > 1 ? ` (+${f.count - 1} more)` : ''}  ${f.message}. Fix: ${f.fix}`
+}
+
+function renderText (results, o, app) {
   const lines = []
-  if (!results.length) return `No Capacitor plugins found in ${path.resolve(o.dir)}/node_modules. Did you run npm ci?\n`
+  if (app) {
+    lines.push(`APP    ${app.errors} errors, ${app.warnings} warnings`)
+    for (const f of app.findings) lines.push(textFinding(f.file, f))
+  }
+  if (!results.length) {
+    lines.push(`No Capacitor plugins found in ${path.resolve(o.dir)}/node_modules. Did you run npm ci?`)
+    return lines.join('\n') + '\n'
+  }
   for (const r of results) {
     lines.push(`${LABEL[r.verdict].padEnd(6)} ${r.name}@${r.version}  (${peerText(r)}; ${r.errors} errors, ${r.warnings} warnings)`)
-    for (const f of r.findings) {
-      lines.push(`       ${f.severity === 'error' ? 'x' : '!'} ${r.path}/${f.file}:${f.line}${f.count > 1 ? ` (+${f.count - 1} more)` : ''}  ${f.message}. Fix: ${f.fix}`)
-    }
+    for (const f of r.findings) lines.push(textFinding(`${r.path}/${f.file}`, f))
     if (r.verdict !== 'ok') lines.push(`       index: ${INDEX}#${anchor(r.name)}`)
   }
   const c = count(results)
@@ -59,22 +70,28 @@ function renderText (results, o) {
 
 function esc (s) { return String(s).replace(/%/g, '%25').replace(/\r/g, '%0D').replace(/\n/g, '%0A') }
 
-function renderGithub (results, o) {
+function renderGithub (results, o, app) {
   const lines = []
+  function annotate (name, file, f) {
+    lines.push(`::${f.severity} file=${file},line=${f.line},title=${esc(name + ': ' + f.rule)}::${esc(f.message + '. Fix: ' + f.fix)}`)
+  }
+  if (app) for (const f of app.findings) annotate('APP', f.file, f)
   for (const r of results) {
-    for (const f of r.findings) {
-      lines.push(`::${f.severity} file=${r.path}/${f.file},line=${f.line},title=${esc(r.name + ': ' + f.rule)}::${esc(f.message + '. Fix: ' + f.fix)}`)
-    }
+    for (const f of r.findings) annotate(r.name, `${r.path}/${f.file}`, f)
     if (r.peer === 'excludes') lines.push(`::warning title=${esc(r.name)}::${esc(`${r.name}@${r.version} declares @capacitor/core ${r.peerRange}, which excludes ${o.target}; npm install will fail with ERESOLVE`)}`)
   }
-  return lines.join('\n') + (lines.length ? '\n' : '') + renderText(results, o)
+  return lines.join('\n') + (lines.length ? '\n' : '') + renderText(results, o, app)
 }
 
 function mdCell (s) { return String(s).replace(/\|/g, '\\|').replace(/\n/g, ' ') }
 
-function renderMarkdown (results, o) {
+function renderMarkdown (results, o, app) {
   const lines = [`## Capacitor ${o.target} plugin check`, '', '| Plugin | Version | Peer | Verdict | Errors | Warnings |', '|---|---|---|---|---|---|']
   for (const r of results) lines.push(`| ${mdCell(r.name)} | ${mdCell(r.version)} | ${mdCell(r.peerRange || '—')} | ${LABEL[r.verdict]} | ${r.errors} | ${r.warnings} |`)
+  if (app) {
+    lines.push('', '### APP', '', `${app.errors} errors, ${app.warnings} warnings`, '')
+    for (const f of app.findings) lines.push(`- \`${mdCell(f.file)}:${f.line}\`: ${mdCell(f.message)}. Fix: ${mdCell(f.fix)}`)
+  }
   const withF = results.filter(r => r.findings.length)
   if (withF.length) {
     lines.push('', '### Findings', '')
@@ -89,8 +106,9 @@ function count (results) {
   return c
 }
 
-function exitCode (results, failOn) {
+function exitCode (results, failOn, app) {
   if (failOn === 'none') return 0
+  if (app && (app.errors || (failOn === 'warning' && app.warnings))) return 1
   const bad = results.some(r => r.verdict === 'breaks' || r.verdict === 'breaks-spm' || r.verdict === 'peer-only' || (failOn === 'warning' && r.verdict === 'warnings'))
   return bad ? 1 : 0
 }
@@ -102,12 +120,13 @@ function main (argv) {
   const root = path.resolve(o.dir)
   const ignoreList = o.ignore.concat(readIgnoreFile(root))
   const results = scanProject(root, { target: o.target }).filter(r => !isIgnored(r, ignoreList))
-  const out = o.format === 'json' ? JSON.stringify({ target: o.target, plugins: results }, null, 2) + '\n'
-    : o.format === 'github' ? renderGithub(results, o)
-      : o.format === 'markdown' ? renderMarkdown(results, o)
-        : renderText(results, o)
+  const app = o.app ? scanApp(root) : undefined
+  const out = o.format === 'json' ? JSON.stringify({ target: o.target, plugins: results, app }, null, 2) + '\n'
+    : o.format === 'github' ? renderGithub(results, o, app)
+      : o.format === 'markdown' ? renderMarkdown(results, o, app)
+        : renderText(results, o, app)
   process.stdout.write(out)
-  return exitCode(results, o.failOn)
+  return exitCode(results, o.failOn, app)
 }
 
 if (require.main === module) process.exitCode = main(process.argv.slice(2))

@@ -21,6 +21,12 @@ SPM    @capacitor-community/sqlite@8.1.1  (peer >=8.0.0 admits target; 1 errors,
        x node_modules/@capacitor-community/sqlite/Package.swift:13 (+2 more)  Package.swift still depends on capacitor-swift-pm (breaks iOS apps that use Swift Package Manager). Fix: ...
 ```
 
+## Checking your app's build files
+
+Run `npx github:jesusborobia3/capacitor9-check --app` to also check `android/build.gradle`, `android/app/build.gradle` (including their `.kts` variants), `android/gradle.properties` and `ios/App/CapApp-SPM/Package.swift`. Missing files are skipped. The plugin source checks do not run on the app's code.
+
+Results appear under **APP** (a separate `app` object in JSON) and count towards `--fail-on`, not the plugin totals. Without `--app` only installed plugins are checked.
+
 ## GitHub Action
 
 ```yaml

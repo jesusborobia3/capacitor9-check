@@ -4,7 +4,7 @@ const assert = require('node:assert')
 const { execFileSync, spawnSync } = require('child_process')
 const path = require('path')
 const fs = require('fs')
-const { fixture } = require('./fixture')
+const { fixture, write } = require('./fixture')
 const { parseArgs, exitCode } = require('../bin/capacitor9-check')
 
 const BIN = path.join(__dirname, '..', 'bin', 'capacitor9-check.js')
@@ -58,6 +58,38 @@ test('empty project says so', () => {
   const root = fs.mkdtempSync(path.join(require('os').tmpdir(), 'c9c-empty-'))
   const out = execFileSync('node', [BIN, root], { encoding: 'utf8' })
   assert.match(out, /No Capacitor plugins found/)
+})
+
+test('--app checks the app build files even without node_modules, only on request', () => {
+  const root = path.join(__dirname, 'fixtures', 'app')
+  const run = (...args) => execFileSync('node', [BIN, root, ...args], { encoding: 'utf8' })
+  assert.deepStrictEqual(JSON.parse(run('--format', 'json')), { target: '9.0.0', plugins: [] })
+  const { app, plugins } = JSON.parse(run('--app', '--format', 'json'))
+  assert.deepStrictEqual(plugins, [])
+  assert.deepStrictEqual(app.findings.map(f => [f.rule, f.file, f.line]), [
+    ['gradle-jcenter', 'android/build.gradle', 2],
+    ['gradle-proguard-android-txt', 'android/app/build.gradle', 1],
+    ['gradle-properties-agp-flags', 'android/gradle.properties', 1],
+    ['spm-capacitor-swift-pm', 'ios/App/CapApp-SPM/Package.swift', 1]
+  ])
+  assert.match(run('--app'), /^APP\b[\s\S]*android\/build\.gradle:2/m)
+  assert.match(run('--app', '--format', 'markdown'), /^### APP\b/m)
+  assert.match(run('--app', '--format', 'github'), /^::error file=android\/build\.gradle,line=2,title=APP: gradle-jcenter::/m)
+  assert.strictEqual(spawnSync('node', [BIN, root, '--app', '--fail-on', 'error']).status, 1)
+})
+
+test('--app skips app source and plugin-only rules and keeps plugins separate', () => {
+  const root = fixture()
+  write(root, 'android/app/src/main/java/App.java', '@NativePlugin class App {}')
+  write(root, 'ios/App/App.swift', 'let x = CAPBridge.foo')
+  write(root, 'android/build.gradle.kts', 'implementation("androidx.core:core-ktx:1.0")')
+  const run = (...args) => spawnSync('node', [BIN, root, '--app', '--ignore', '@acme/old,peer-only,nested-plugin', '--format', 'json', ...args])
+  const result = run('--fail-on', 'error')
+  assert.strictEqual(result.status, 0)
+  const { app, plugins } = JSON.parse(result.stdout)
+  assert.deepStrictEqual(plugins.map(p => p.name), ['new-plugin'])
+  assert.deepStrictEqual(app.findings.map(f => f.rule), ['gradle-core-ktx'])
+  assert.strictEqual(run('--fail-on', 'warning').status, 1)
 })
 
 test('--ignore drops a plugin by name or by name@range', () => {
