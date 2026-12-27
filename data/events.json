@@ -1,5 +1,63 @@
 [
  {
+  "date": "2026-12-27T19:42:38.681Z",
+  "name": "@aparajita/capacitor-secure-storage",
+  "from": "breaks-spm",
+  "to": "warnings",
+  "version": "9.0.0",
+  "prevVersion": "8.0.1",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-27T19:42:38.681Z",
+  "name": "@aparajita/capacitor-biometric-auth",
+  "from": "breaks-spm",
+  "to": "warnings",
+  "version": "11.0.0",
+  "prevVersion": "10.0.0",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-27T19:42:38.681Z",
+  "name": "@capacitor-community/exif",
+  "from": null,
+  "to": "breaks",
+  "version": "8.0.0",
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-27T19:42:38.681Z",
+  "name": "@shenai/capacitor-sdk",
+  "from": null,
+  "to": "breaks",
+  "version": "3.2.1",
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-27T19:42:38.681Z",
+  "name": "@odion-cloud/capacitor-volume-control",
+  "from": null,
+  "to": "breaks",
+  "version": "2.0.3",
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-27T19:42:38.681Z",
+  "name": "@capacitor-firebase/functions",
+  "from": null,
+  "to": "warnings",
+  "version": "9.0.0",
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-27T19:42:38.681Z",
+  "name": "llama-cpp-capacitor",
+  "from": null,
+  "to": "breaks",
+  "version": "0.1.5",
+  "kind": "added"
+ },
+ {
   "date": "2026-12-23T12:42:48.182Z",
   "name": "@capacitor-community/in-app-review",
   "from": "breaks",
