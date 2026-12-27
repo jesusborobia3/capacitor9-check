@@ -23,6 +23,12 @@ SPM    @capacitor-community/sqlite@8.1.1  (peer >=8.0.0 admits target; 1 errors,
 
 Yarn Plug'n'Play installs (`.pnp.cjs`) are not supported. The CLI reports this on stderr and exits with code 2 instead of returning an empty scan. Set `nodeLinker: node-modules` in `.yarnrc.yml`, run `yarn install`, and then rerun the check.
 
+## Checking your app's build files
+
+Run `npx github:jesusborobia3/capacitor9-check --app` to also check `android/build.gradle`, `android/app/build.gradle` (including their `.kts` variants), `android/gradle.properties` and `ios/App/CapApp-SPM/Package.swift`. Missing files are skipped. The plugin source checks do not run on the app's code.
+
+Results appear under **APP** (a separate `app` object in JSON) and count towards `--fail-on`, not the plugin totals. Without `--app` only installed plugins are checked.
+
 ## GitHub Action
 
 ```yaml

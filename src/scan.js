@@ -1,7 +1,7 @@
 'use strict'
 const fs = require('fs')
 const path = require('path')
-const { rules } = require('./rules')
+const { rules, APP_GUIDE } = require('./rules')
 const { satisfies } = require('./semver')
 
 const CORE_PKGS = new Set(['@capacitor/core', '@capacitor/cli', '@capacitor/android', '@capacitor/ios'])
@@ -110,16 +110,33 @@ function peerVerdict (pkg, target) {
   return { range, peer: ok === null ? 'unknown' : ok ? 'admits' : 'excludes' }
 }
 
-// Scan one installed plugin directory.
-function scanPackage (dir, { target = '9.0.0' } = {}) {
-  const pkg = JSON.parse(fs.readFileSync(path.join(dir, 'package.json'), 'utf8'))
-  const files = walk(dir, dir, [])
+function scanFiles (dir, files) {
   const findings = []
   for (const rel of files) {
     let text
     try { text = fs.readFileSync(path.join(dir, rel), 'utf8') } catch { continue }
     findings.push(...dedupe(scanText(rel, text)))
   }
+  return findings
+}
+
+// Only the app's build files, not plugin source, generated modules or Pods.
+function scanApp (root) {
+  const findings = scanFiles(root, [
+    'android/build.gradle', 'android/build.gradle.kts',
+    'android/app/build.gradle', 'android/app/build.gradle.kts',
+    'android/gradle.properties', 'ios/App/CapApp-SPM/Package.swift'
+  ])
+  for (const f of findings) f.guide = APP_GUIDE
+  const errors = findings.filter(f => f.severity === 'error').length
+  return { errors, warnings: findings.length - errors, findings }
+}
+
+// Scan one installed plugin directory.
+function scanPackage (dir, { target = '9.0.0' } = {}) {
+  const pkg = JSON.parse(fs.readFileSync(path.join(dir, 'package.json'), 'utf8'))
+  const files = walk(dir, dir, [])
+  const findings = scanFiles(dir, files)
   const hasAndroid = files.some(f => kindOf(f) === 'android-src')
   const hasIos = files.some(f => kindOf(f) === 'ios-src')
   const libGradle = files.find(f => /^android\/build\.gradle(\.kts)?$/.test(f))
@@ -223,4 +240,4 @@ function readIgnoreFile (root) {
   return Array.isArray(parsed && parsed.ignore) ? parsed.ignore.filter(x => typeof x === 'string') : []
 }
 
-module.exports = { parseIgnoreEntry, isIgnored, readIgnoreFile, dedupe, kindOf, stripComments, scanText, scanPackage, findPlugins, scanProject, peerVerdict }
+module.exports = { parseIgnoreEntry, isIgnored, readIgnoreFile, dedupe, kindOf, stripComments, scanText, scanApp, scanPackage, findPlugins, scanProject, peerVerdict }
