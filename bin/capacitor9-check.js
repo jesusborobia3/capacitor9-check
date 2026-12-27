@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 'use strict'
 const path = require('path')
+const fs = require('fs')
 const { scanProject, isIgnored, readIgnoreFile } = require('../src/scan')
 
 const HELP = `Usage: capacitor9-check [dir] [--target 9.0.0] [--format text|json|github|markdown] [--fail-on error|warning|none] [--ignore <pkg[@range]>]...
@@ -100,6 +101,10 @@ function main (argv) {
   try { o = parseArgs(argv) } catch (e) { process.stderr.write(e.message + '\n\n' + HELP + '\n'); return 2 }
   if (o.help) { process.stdout.write(HELP + '\n'); return 0 }
   const root = path.resolve(o.dir)
+  if (fs.existsSync(path.join(root, '.pnp.cjs'))) {
+    process.stderr.write('Yarn Plug\'n\'Play (.pnp.cjs) is not supported. Set nodeLinker: node-modules in .yarnrc.yml, then run yarn install before scanning.\n')
+    return 2
+  }
   const ignoreList = o.ignore.concat(readIgnoreFile(root))
   const results = scanProject(root, { target: o.target }).filter(r => !isIgnored(r, ignoreList))
   const out = o.format === 'json' ? JSON.stringify({ target: o.target, plugins: results }, null, 2) + '\n'

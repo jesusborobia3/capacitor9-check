@@ -92,3 +92,20 @@ test('action.yml passes its ignore input to --ignore', () => {
   assert.match(yml, /C9C_IGNORE: \$\{\{ inputs\.ignore \}\}/)
   assert.match(yml, /--ignore "\$C9C_IGNORE"/)
 })
+
+test('Yarn Plug’n’Play project explains unsupported layout and exits 2 in every format', () => {
+  const root = fs.mkdtempSync(path.join(require('os').tmpdir(), 'c9c-pnp-'))
+  try {
+    fs.writeFileSync(path.join(root, '.pnp.cjs'), 'throw Error("PnP loader must never be executed")')
+    for (const format of ['text', 'json', 'github', 'markdown']) {
+      const result = spawnSync('node', [BIN, root, '--format', format], { encoding: 'utf8' })
+      assert.strictEqual(result.status, 2)
+      assert.match(result.stderr, /Yarn Plug.n.Play/)
+      assert.match(result.stderr, /nodeLinker: node-modules/)
+      assert.match(result.stderr, /yarn install/)
+      assert.strictEqual(result.stdout, '')
+    }
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true })
+  }
+})
