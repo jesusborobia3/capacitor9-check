@@ -29,6 +29,29 @@ Run `npx github:jesusborobia3/capacitor9-check --app` to also check `android/bui
 
 Results appear under **APP** (a separate `app` object in JSON) and count towards `--fail-on`, not the plugin totals. Without `--app` only installed plugins are checked.
 
+## Patching a plugin while you wait for a fix
+
+For [`capacitor-datawedge@0.3.5`](https://jesusborobia3.github.io/capacitor9-check/#capacitor-datawedge), the only error is the ProGuard file that AGP 9 removed. In your app, run `npm install --save-dev patch-package`, then edit `node_modules/capacitor-datawedge/android/build.gradle` as shown below.
+
+```diff
+-            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
++            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+```
+
+Run `npx patch-package capacitor-datawedge` to save the change. Add `postinstall` to the `scripts` in your app's `package.json` (or append ` && patch-package` to an existing `postinstall`).
+
+```json
+{
+  "scripts": {
+    "postinstall": "patch-package"
+  }
+}
+```
+
+Commit `patches/capacitor-datawedge+0.3.5.patch`, `package.json` and `package-lock.json`. Run `npm ci` with dev dependencies and install scripts enabled, then rerun the check. The plugin now reports zero errors and two warnings.
+
+Open a PR with the same one-line change in the plugin's repository. Remove the patch when you upgrade to a release that includes the fix.
+
 ## GitHub Action
 
 ```yaml
