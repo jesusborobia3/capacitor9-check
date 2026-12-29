@@ -54,6 +54,49 @@ test('json and markdown', () => {
   assert.match(md, /\| @acme\/old \| 8\.1\.0 \| >=8\.0\.0 \| SPM \|/)
 })
 
+test('SARIF 2.1.0 maps every file finding to its rule and relative location', () => {
+  const root = fixture()
+  write(root, 'android/build.gradle', 'jcenter()')
+  write(root, 'node_modules/new-plugin/android/src/main/java/With space #.java', '@NativePlugin class Old {}')
+  const run = (...args) => spawnSync('node', [BIN, root, '--app', ...args], { encoding: 'utf8' })
+  const json = JSON.parse(run('--format', 'json').stdout)
+  const output = run('--format', 'sarif', '--fail-on', 'error')
+  assert.strictEqual(output.status, 1)
+  const sarif = JSON.parse(output.stdout)
+  assert.strictEqual(sarif.version, '2.1.0')
+  assert.strictEqual(sarif.runs.length, 1)
+  const { tool, results } = sarif.runs[0]
+  const { rules } = require('../src/rules')
+  assert.deepStrictEqual(tool.driver.rules.slice(0, rules.length).map(r => [r.id, r.shortDescription.text]), rules.map(r => [r.id, r.message]))
+  const expected = [
+    ...json.app.findings.map(f => [f, f.file]),
+    ...json.plugins.flatMap(p => p.findings.map(f => [f, p.path + '/' + f.file]))
+  ]
+  assert.deepStrictEqual(results.map(r => {
+    const { artifactLocation, region } = r.locations[0].physicalLocation
+    assert.strictEqual(tool.driver.rules[r.ruleIndex].id, r.ruleId)
+    assert.match(r.message.text, /Fix:/)
+    return [r.ruleId, r.level, decodeURIComponent(artifactLocation.uri), region.startLine]
+  }), expected.map(([f, file]) => [f.rule, f.severity, file, f.line]))
+  assert.ok(results.some(r => r.ruleId === 'r8-no-consumer-rules'))
+  assert.ok(results.some(r => r.locations[0].physicalLocation.artifactLocation.uri.includes('With%20space%20%23.java')))
+  const ignored = run('--format', 'sarif', '--ignore', '@acme/old')
+  const remaining = JSON.parse(ignored.stdout).runs[0].results.map(r => decodeURIComponent(r.locations[0].physicalLocation.artifactLocation.uri))
+  assert.ok(!remaining.includes('node_modules/@acme/old/Package.swift'))
+  assert.ok(remaining.some(file => file.includes('/old/node_modules/nested-plugin/')))
+  assert.match(run('--help').stdout, /sarif/)
+})
+
+test('SARIF empty projects still have valid empty results', () => {
+  const root = fs.mkdtempSync(path.join(require('os').tmpdir(), 'c9c-sarif-'))
+  try {
+    const out = execFileSync('node', [BIN, root, '--format', 'sarif'], { encoding: 'utf8' })
+    assert.deepStrictEqual(JSON.parse(out).runs[0].results, [])
+  } finally {
+    fs.rmSync(root, { recursive: true, force: true })
+  }
+})
+
 test('empty project says so', () => {
   const root = fs.mkdtempSync(path.join(require('os').tmpdir(), 'c9c-empty-'))
   const out = execFileSync('node', [BIN, root], { encoding: 'utf8' })
@@ -129,7 +172,7 @@ test('Yarn Plug’n’Play project explains unsupported layout and exits 2 in ev
   const root = fs.mkdtempSync(path.join(require('os').tmpdir(), 'c9c-pnp-'))
   try {
     fs.writeFileSync(path.join(root, '.pnp.cjs'), 'throw Error("PnP loader must never be executed")')
-    for (const format of ['text', 'json', 'github', 'markdown']) {
+    for (const format of ['text', 'json', 'github', 'markdown', 'sarif']) {
       const result = spawnSync('node', [BIN, root, '--format', format], { encoding: 'utf8' })
       assert.strictEqual(result.status, 2)
       assert.match(result.stderr, /Yarn Plug.n.Play/)

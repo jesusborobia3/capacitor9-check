@@ -63,6 +63,16 @@ Open a PR with the same one-line change in the plugin's repository. Remove the p
 
 Each finding becomes an annotation on the file inside `node_modules`.
 
+### SARIF output
+
+Generate a SARIF 2.1.0 file for a code-scanning consumer:
+
+```sh
+npx github:jesusborobia3/capacitor9-check --format sarif > capacitor9.sarif
+```
+
+The report contains one result per file finding, including app findings when `--app` is set, with project-relative paths and line numbers. You can pass the report to a SARIF uploader such as `github/codeql-action/upload-sarif` in a repository with code scanning enabled. Peer-only incompatibilities do not have a file finding and are not included; `--fail-on` still takes them into account.
+
 ### Skipping plugins you already patched
 
 Skip a plugin by name, or by `name@range` (the range is matched against the installed version):

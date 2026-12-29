@@ -2,9 +2,10 @@
 'use strict'
 const path = require('path')
 const fs = require('fs')
+const { rules } = require('../src/rules')
 const { scanProject, scanApp, isIgnored, readIgnoreFile } = require('../src/scan')
 
-const HELP = `Usage: capacitor9-check [dir] [--app] [--target 9.0.0] [--format text|json|github|markdown] [--fail-on error|warning|none] [--ignore <pkg[@range]>]...
+const HELP = `Usage: capacitor9-check [dir] [--app] [--target 9.0.0] [--format text|json|github|markdown|sarif] [--fail-on error|warning|none] [--ignore <pkg[@range]>]...
 
 Scans the Capacitor plugins installed in <dir>/node_modules (run npm ci first) for the
 Android/iOS APIs and build settings that Capacitor 9 removed, and for peer ranges that
@@ -27,7 +28,7 @@ function parseArgs (argv) {
     else if (a.startsWith('--')) throw new Error('Unknown option ' + a)
     else o.dir = a
   }
-  if (!['text', 'json', 'github', 'markdown'].includes(o.format)) throw new Error('Bad --format ' + o.format)
+  if (!['text', 'json', 'github', 'markdown', 'sarif'].includes(o.format)) throw new Error('Bad --format ' + o.format)
   if (!['error', 'warning', 'none'].includes(o.failOn)) throw new Error('Bad --fail-on ' + o.failOn)
   return o
 }
@@ -101,6 +102,46 @@ function renderMarkdown (results, o, app) {
   return lines.join('\n') + '\n'
 }
 
+function renderSarif (results, o, app) {
+  const descriptors = []
+  const ruleIndices = new Map()
+  function addRule (id, message, severity) {
+    if (!ruleIndices.has(id)) {
+      ruleIndices.set(id, descriptors.length)
+      descriptors.push({ id, shortDescription: { text: message }, defaultConfiguration: { level: severity } })
+    }
+    return ruleIndices.get(id)
+  }
+  for (const r of rules) addRule(r.id, r.message, r.severity)
+  const findings = []
+  function addFinding (file, f) {
+    // Scan-generated findings (such as missing consumer rules) have no regex rule.
+    const ruleIndex = addRule(f.rule, f.message, f.severity)
+    findings.push({
+      ruleId: f.rule,
+      ruleIndex,
+      level: f.severity,
+      message: { text: f.message + '. Fix: ' + f.fix },
+      locations: [{
+        physicalLocation: {
+          artifactLocation: { uri: file.split('/').map(encodeURIComponent).join('/') },
+          region: { startLine: f.line }
+        }
+      }]
+    })
+  }
+  if (app) for (const f of app.findings) addFinding(f.file, f)
+  for (const r of results) for (const f of r.findings) addFinding(r.path + '/' + f.file, f)
+  return JSON.stringify({
+    $schema: 'https://json.schemastore.org/sarif-2.1.0.json',
+    version: '2.1.0',
+    runs: [{
+      tool: { driver: { name: 'capacitor9-check', informationUri: 'https://github.com/jesusborobia3/capacitor9-check', rules: descriptors } },
+      results: findings
+    }]
+  }, null, 2) + '\n'
+}
+
 function count (results) {
   const c = { breaks: 0, 'breaks-spm': 0, 'peer-only': 0, warnings: 0, ok: 0 }
   for (const r of results) c[r.verdict]++
@@ -129,11 +170,12 @@ function main (argv) {
   const out = o.format === 'json' ? JSON.stringify({ target: o.target, plugins: results, app }, null, 2) + '\n'
     : o.format === 'github' ? renderGithub(results, o, app)
       : o.format === 'markdown' ? renderMarkdown(results, o, app)
-        : renderText(results, o, app)
+        : o.format === 'sarif' ? renderSarif(results, o, app)
+          : renderText(results, o, app)
   process.stdout.write(out)
   return exitCode(results, o.failOn, app)
 }
 
 if (require.main === module) process.exitCode = main(process.argv.slice(2))
 
-module.exports = { anchor, INDEX, parseArgs, renderText, renderMarkdown, renderGithub, exitCode, main }
+module.exports = { anchor, INDEX, parseArgs, renderText, renderMarkdown, renderGithub, renderSarif, exitCode, main }
