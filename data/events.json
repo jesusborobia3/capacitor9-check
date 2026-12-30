@@ -1,5 +1,46 @@
 [
  {
+  "date": "2026-12-30T13:09:57.937Z",
+  "name": "capacitor-native-settings",
+  "from": "breaks-spm",
+  "to": "warnings",
+  "version": "9.0.0",
+  "prevVersion": "8.2.1",
+  "kind": "release"
+ },
+ {
+  "date": "2026-12-30T13:09:57.937Z",
+  "name": "@kiwi-health/capacitor-health-connect",
+  "from": null,
+  "to": "breaks",
+  "version": "0.0.43",
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-30T13:09:57.937Z",
+  "name": "capacitor-plugin-nostr-signer",
+  "from": null,
+  "to": "breaks",
+  "version": "0.2.0",
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-30T13:09:57.937Z",
+  "name": "capacitor-health-connect",
+  "from": null,
+  "to": "breaks",
+  "version": "0.7.0",
+  "kind": "added"
+ },
+ {
+  "date": "2026-12-30T13:09:57.937Z",
+  "name": "@microbit/capacitor-community-nordic-dfu",
+  "from": null,
+  "to": "breaks",
+  "version": "8.0.0-microbit.1",
+  "kind": "added"
+ },
+ {
   "date": "2026-12-27T19:42:38.681Z",
   "name": "@aparajita/capacitor-secure-storage",
   "from": "breaks-spm",
